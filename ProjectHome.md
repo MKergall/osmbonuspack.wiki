@@ -1,7 +1,7 @@
 osmdroid is a library to interact with OpenStreetMap data inside an Android application. It offers an almost full/free replacement to Android map objects: MapView, MapController, Overlays, etc.
 
 This "OSMBonusPack" library complements osmdroid with (very) useful classes:
-  * [[Markers]|[Tutorial_0] with nice and flexible "cartoon-bubbles",
+  * [[Markers]|[Tutorial_0]] with nice and flexible "cartoon-bubbles",
   * [[Routes and Directions]|[Tutorial_1]],
   * [[Points of Interests]|[Tutorial_2]] (directory services),
   * [[Marker Clustering]|[Tutorial_3]],
