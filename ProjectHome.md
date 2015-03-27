@@ -17,40 +17,40 @@ The [OSMNavigator](OSMNavigator.md) application demonstrates the use of these cl
 
 # Examples #
 
-Geocoding, route display, bubble on the destination with the address and an image<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmnavigator_1_1.png' width='368'><br />
+Geocoding, route display, bubble on the destination with the address and an image<br />\
+[[images/osmnavigator_1_1.png]]
 
 Turn-by-turn instructions shown in bubbles (with instructions in the default language of the phone):<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_2_1.png'><br />
+[[images/osmbonuspackdemo_2_1.png]]
 
 The same turn-by-turn instructions shown in list view:<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_3_1.png'><br />
+[[images/osmbonuspackdemo_3_1.png]]
 
 Searching for fuel stations along the route:<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_4_1.png'>
+[[images/osmbonuspackdemo_4_1.png]]
 
 Searching fo cinemas inside an area, with clustered markers:<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_4_2.png' height='530'><br />
+[[images/osmbonuspackdemo_4_2.png]]
 
 Showing Wikipedia POIs related to the current map view. In the bubble, the "more info" button will open the full Wikipedia page: <br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_5_3.png'><br />
+[[images/osmbonuspackdemo_5_3.png]]
 
 Showing geolocalized Flickr photos related to the current map view:<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_6_1.png'><br />
+[[images/osmbonuspackdemo_6_1.png]]
 
 Showing geolocalized Picasa photos related to the current map view: 1) on the map, and 2) as a list view<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmnavigator_7_1.png' width='368'>
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmnavigator_8_1.png' width='368'><br />
+[[images/osmnavigator_7_1.png]]
+[[images/osmnavigator_8_1.png]]
 
 When searching a place by name, shows its enclosing polygon<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_9_2.png' width='368'><br />
+[[images/osmbonuspackdemo_9_2.png]]
 
 MapBox Satellite maps in OSMNavigator:<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_10_1.png' width='368'><br />
+[[images/osmbonuspackdemo_10_1.png]]
 
 Support for KML content. Example: on the left, a Google Maps "My Places", rendered with OSMBonusPack on the right:<br />
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_12.png' height='530'>
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_11.png' height='530'><br />
+[[images/osmbonuspackdemo_12.png]]
+[[images/osmbonuspackdemo_11.png]]
 
 <h1>How to use it</h1>
 Start with the <a href='HowToInclude.md'>installation guide</a>, then follow the <a href='Tutorial_0.md'>Tutorials</a>.<br>

@@ -57,7 +57,7 @@ If there is no route defined, features will be searched in the "view", the area 
 
 Warning: the search returns a maximum of 100 results. Narrow your view if needed.
 
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_4_2.png' height='530'><br>
+[[images/osmbonuspackdemo_4_2.png]]
 
 In the options menu, you can use "Features list" item to display all the features as a list.<br>
 <br>

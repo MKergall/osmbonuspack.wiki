@@ -110,7 +110,7 @@ map.getOverlays().add(myGroundOverlay);
 
 The result:
 
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/tuto_polygon_groundoverlay.png' width='300'>
+[[images/tuto_polygon_groundoverlay.png]]
 
 <h1>Conclusion</h1>
 Well, "That's all Folks!"<br>

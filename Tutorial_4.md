@@ -64,7 +64,7 @@ map.zoomToBoundingBox(kmlDocument.mKmlRoot.getBoundingBox());
 
 The result when loading "Paris Tour" URL:
 
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/tuto_kml.png'>
+[[images/tuto_kml.png]]
 
 <h1>13. Styling overlays</h1>
 In chapter 12, you used KML samples including styles, and the overlays were reflecting these styles.<br>

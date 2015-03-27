@@ -19,7 +19,7 @@ You can safely get up to 500 features in one request.
 
 Example when querying "amenity=cinema":
 
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_4_2.png' height='530'>
+[[images/osmbonuspackdemo_4_2.png]]
 
 <h1>KML flavor</h1>
 It combines the power of OverpassAPI query language, with the power of KML  representation.<br>
@@ -47,7 +47,7 @@ Some use cases:<br>
 
 Example when querying "building":<br>
 <br>
-<img src='http://osmbonuspack.googlecode.com/svn/BonusPackDownloads/img/osmbonuspackdemo_13.png' height='530'>
+[[images/osmbonuspackdemo_13.png]]
 
 For more complex searches, have a look at #urlForTagSearchKml, and then you can build your own Overpass API request. You should be familiar with the <a href='http://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL'>OverpassQL</a> query syntax.<br>
 <br>
