@@ -1,4 +1,4 @@
-(we assume you already followed [Tutorial\_1](Tutorial_1.md) and [Tutorial\_2](Tutorial_2.md)])
+(we assume you already followed [[Tutorial_1]] and [[Tutorial_2]])
 
 # 12. Loading KML content
 
@@ -30,7 +30,7 @@ kmlDocument.parseUrl(url);
 
 This KmlDocument now contains the whole KML Document.
 In particular, it contains a KmlFolder: mKmlRoot, which is the entry point to the KML hierarchy.
-Don't hesitate to have a look at [KML](KML.md) Wiki page: you will need to understand the KML classes if you want to go further and manipulate your KML structure.
+Don't hesitate to have a look at [[KML]] Wiki page: you will need to understand the KML classes if you want to go further and manipulate your KML structure.
 
 But for now, we mainly wish to see the graphics on the screen.
 
@@ -203,9 +203,9 @@ File localFile = kmlDocument.getDefaultPathForAndroid("my_route.json");
 kmlDocument.saveAsGeoJSON(localFile);
 ```
 
-You can refer to [[GeoJSON|GeoJSON]] Wiki page for more details.
+You can refer to [[GeoJSON]] Wiki page for more details.
 
 Note that GeoJSON format doesn't provide styling attributes. So the chapter 13 above about styling will be very useful if you want to display GeoJSON content.
 
 # Next step
-See you soon on [[Tutorial_5|Tutorial_5]], to discover Map events handling, Polygons and GroundOverlays.
+See you soon on [[Tutorial_5]], to discover Map events handling, Polygons and GroundOverlays.

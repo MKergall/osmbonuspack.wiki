@@ -1,4 +1,4 @@
-(we assume you already followed [[Tutorial_1|Tutorial_1]])
+(we assume you already followed [[Tutorial_1]])
 
 # 5. OpenStreetMap POIs with Nominatim
 "Points Of Interest" (POIs in short) are a very common need in map applications.
@@ -49,7 +49,7 @@ for (POI poi:pois){
 Okay, you can test it. Clicking on a POI marker will open its bubble and display the cinema name and address.
 
 Nominatim also allows to search POIs along a route.
-So, using the road you built in [Tutorial\_1](Tutorial_1.md), you can also get your POIs this way:
+So, using the road you built in [[Tutorial_1]], you can also get your POIs this way:
 ```java
 ArrayList<POI> pois = poiProvider.getPOIAlong(road.getRouteLow(), "fuel", 50, 2.0);
 ```
@@ -199,4 +199,4 @@ You can build and use your own bubble layouts, but some components are mandatory
 Take care to respect the exact spelling of these ids.
 If you don't need these components, each one can be in status hidden or gone.
 
-To discover other features, look at [[Tutorial_3|Tutorial_3]].
+To discover other features, look at [[Tutorial_3]].

@@ -11,7 +11,7 @@ So:
 2. Once you have played with the tutos and want to work on your real app, have a look at the OSMNavigator source code, where network calls are done in async tasks.
 
 # Introduction
-To set-up your project, see [[HowToInclude|HowToInclude]] wiki page.
+To set-up your project, see [[HowToInclude]] wiki page.
 
 Then, let's start with a super-simple Android application using osmdroid, and displaying a map in an activity. Typically, that:
 
@@ -92,4 +92,4 @@ startMarker.setTitle("Start point");
 
 - Refresh the map!
 
-- Okay, you got it. Now, let's start with really new stuff: routes and directions, in [[Tutorial_1|Tutorial_1]].
+- Okay, you got it. Now, let's start with really new stuff: routes and directions, in [[Tutorial_1]].

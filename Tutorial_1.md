@@ -1,4 +1,4 @@
-**We assume you already followed [[Tutorial_0|Tutorial_0]].**
+**We assume you already followed [[Tutorial_0]].**
 
 # 1. "Hello, Routing World!"
 
@@ -105,4 +105,4 @@ The maneuver id is in node.mManeuverType.
 The possible maneuver ids are [here](http://open.mapquestapi.com/guidance/#maneuvertypes). And the maneuver icons are in OSMNavigator res/drawable-mpi.
 It's boring, so I'm going downstair to take a coffee, while you handle those icons properly.
 
-And see you again on [[Tutorial_2|Tutorial_2]].
+And see you again on [[Tutorial_2]].

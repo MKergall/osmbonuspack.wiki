@@ -1,19 +1,19 @@
 osmdroid is a library to interact with OpenStreetMap data inside an Android application. It offers an almost full/free replacement to Android map objects: MapView, MapController, Overlays, etc.
 
 This "OSMBonusPack" library complements osmdroid with (very) useful classes:
-  * [Markers](Tutorial_0.md) with nice and flexible "cartoon-bubbles",
-  * [Routes and Directions](Tutorial_1.md),
-  * [Points of Interests](Tutorial_2.md) (directory services),
-  * [Marker Clustering](Tutorial_3.md),
-  * Polyline, [Polygon](Tutorial_5.md) and [GroundOverlay](Tutorial_5.md), similar to their Google Maps equivalents,
-  * Support for [KML and GeoJSON](Tutorial_4.md) content,
+  * [[Markers]|[Tutorial_0] with nice and flexible "cartoon-bubbles",
+  * [[Routes and Directions]|[Tutorial_1]],
+  * [[Points of Interests]|[Tutorial_2]] (directory services),
+  * [[Marker Clustering]|[Tutorial_3]],
+  * Polyline, [[Polygon]|[Tutorial_5]] and [[GroundOverlay]|[Tutorial_5]], similar to their Google Maps equivalents,
+  * Support for [[KML and GeoJSON]|[Tutorial_4]] content,
   * Geocoding and Reverse Geocoding,
   * Integrated Cache Management tools for off-line maps
   * and more...
 
-Have a look to the [Features](Features.md).
+Have a look to the [[Features]].
 
-The [OSMNavigator](OSMNavigator.md) application demonstrates the use of these classes. This is a generic-purpose Map/Navigation tool, including a KML viewer and editor.
+The [[OSMNavigator]] application demonstrates the use of these classes. This is a generic-purpose Map/Navigation tool, including a KML viewer and editor.
 
 # Examples
 Geocoding, route display, bubble on the destination with the address and an image
@@ -54,4 +54,4 @@ Support for KML content. Example: on the left, a Google Maps "My Places", render
 # How to use it
 Start with the [[installation guide|HowToInclude]], then follow the [[Tutorials|Tutorial_0]].
 
-In the [Downloads](http://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads), you will find the library (jar file), the javadoc, and the [[OSMNavigator|OSMNavigator]]application.
+In the [Downloads](http://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads), you will find the library (jar file), the javadoc, and the [[OSMNavigator]] application.

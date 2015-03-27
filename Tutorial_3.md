@@ -1,4 +1,4 @@
-(we assume you already followed [[Tutorial_1|Tutorial_1]] and [[Tutorial_2|Tutorial_2]]
+(we assume you already followed [[Tutorial_1]] and [[Tutorial_2]]
 
 # 10. Marker Clustering
 
@@ -65,4 +65,4 @@ If you want to go further, you can also implement your own clustering algorithm.
 
 
 # Next step
-In [[Tutorial_4|Tutorial_4]], you will learn how to use the KML and GeoJSON toolbox.
+In [[Tutorial_4]], you will learn how to use the KML and GeoJSON toolbox.
