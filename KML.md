@@ -1,6 +1,4 @@
-
-
-# Introduction #
+# Introduction
 
 OSMBonusPack implements a subset of KML features.
 
@@ -11,13 +9,12 @@ From an end-user point of view:
 
 If there is an unsupported feature that is key for you, don't hesitate to create an Issue in the Issues tab, explaining your need. We will see if we can add it to the roadmap.
 
-
-# Details #
+# Details
 
 This explanation assumes you know KML concepts.
 See the [KML Reference](https://developers.google.com/kml/documentation/kmlreference) if necessary.
 
-## Supported object types ##
+## Supported object types
 
 Supported KML object types are listed in the table below, with their related OSMBonusPack class:
 
@@ -44,7 +41,7 @@ Supported KML object types are listed in the table below, with their related OSM
 
 Unsupported objects are - normally - just ignored, without raising an error.
 
-## Feature ##
+## Feature
 For all supported **Feature**, supported attributes/elements are:
   * id
   * name
@@ -54,25 +51,24 @@ For all supported **Feature**, supported attributes/elements are:
   * styleUrl: references to external files are not handled.
   * ExtendedData: see restrictions below.
 
-## Document ##
+## Document
 Document is loaded and then handled as a KmlFolder.
 When saving, the root folder is saved as a Document.
 
-## NetworkLink ##
+## NetworkLink
 NetworkLink is handled at loading, but converted to a regular KmlFolder. The content of the related file is completely integrated into the folder hierarchy: the link information is lost, styles of both files are merged.
 
 Supported Link elements:
   * href: must be either a full HTTP address, or a relative path to a local file (ex: "subdir/subfile\_1.kml").
 
-## Geometry ##
+## Geometry
 For all supported **Geometry**:
   * extrude, altitudeMode and tesselate (everything related to 3D display) are not supported. Altitude is kept as is.
 
-
-## Polygon ##
+## Polygon
   * innerBoundaryIs (holes) are supported from v4.2.6.
 
-## GroundOverlay ##
+## GroundOverlay
 Supported from v4.2.7.
 
   * Icon href: either a full HTTP address, or a relative path to a local file
@@ -82,30 +78,29 @@ Supported from v4.2.7.
   * drawOrder is not supported. Draw order will be the order of elements in the KML file.
   * elements related to altitude are not supported.
 
-## Style ##
+## Style
 Inline styles are supported at loading, and converted to shared styles.
 
-## IconStyle ##
+## IconStyle
   * href: either a full HTTP address, or a relative path to a local file (ex: "images/img1.png").
   * heading is supported from 4.2.8
   * hotSpot is supported from 4.2.8. Only fraction units are supported. Hotspot is bottom-centered by default.
 
-## PolyStyle ##
+## PolyStyle
   * fill and outline are not supported, and considered as "true".
 
-## LineStyle ##
+## LineStyle
 None of "gx:" elements are supported.
 
-## StyleMap ##
+## StyleMap
 Supported from v4.6
 
-
-## ExtendedData ##
+## ExtendedData
   * **Data** are supported, with their name and value. displayName is not handled.
   * **SimpleData** are supported, but with no handling of SchemaData, and no control of the Schema: all values are handled as Java Strings. When saving, they will be saved as Data.
   * There is no support for ExtendedData using other namespaces.
 
-## KMZ support ##
+## KMZ support
 Supported from v4.4
 
 Loading of local KMZ files is also supported.
@@ -115,7 +110,7 @@ References to local files external to this KMZ file (using the "../" prefix) is 
 
 Saving in KMZ format is not supported yet (note that you can easily create a KMZ file from your set of files, using a Zip utility).
 
-# Limits #
+# Limits
 
 There is no hard-coded limit in the lib, for instance on the number of folders, levels of folders, number of placemarks, number of coordinates, and so on.
 So the only technical limit is the memory heap.

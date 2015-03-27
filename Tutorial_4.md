@@ -1,6 +1,6 @@
 (we assume you already followed [Tutorial\_1](Tutorial_1.md) and [Tutorial\_2](Tutorial_2.md)])
 
-# 12. Loading KML content #
+# 12. Loading KML content
 
 [KML](http://en.wikipedia.org/wiki/Keyhole_Markup_Language) is a de-facto standard for handling overlays on maps, from a simple list of markers, to complex structures.
 
@@ -19,12 +19,12 @@ Let see it in action. I have a Url to a KML file, and I want to show it on my OS
 End of parenthesis)
 
 First of all, you need a KmlDocument:
-```
+```java
 KmlDocument kmlDocument = new KmlDocument();
 ```
 
 Then you can use it to read and parse your KML content:
-```
+```java
 kmlDocument.parseUrl(url);
 ```
 
@@ -35,7 +35,7 @@ Don't hesitate to have a look at [KML](KML.md) Wiki page: you will need to under
 But for now, we mainly wish to see the graphics on the screen.
 
 So we build the overlays:
-```
+```java
 FolderOverlay kmlOverlay = (FolderOverlay)kmlDocument.mKmlRoot.buildOverlay(this, map, null, null, kmlDocument);
 ```
 
@@ -46,19 +46,19 @@ Yes, this is doing the job. This FolderOverlay will be the container for all ove
   * and KML Folder, handled as OSMBonusPack FolderOverlay, allowing to keep the hierarchical organisation of the KML structure.
 
 Now, add this folder overlay on the map:
-```
+```java
 map.getOverlays().add(kmlOverlay);
 ```
 
 And don't forget to redraw your map view:
-```
+```java
 map.invalidate();
 ```
 
 Now give this a try.
 
 You see nothing? Try to move your map at the right place. Or set automatically the view on the whole stuff, using its bounding box:
-```
+```java
 map.zoomToBoundingBox(kmlDocument.mKmlRoot.getBoundingBox());
 ```
 
@@ -66,131 +66,146 @@ The result when loading "Paris Tour" URL:
 
 [[images/tuto_kml.png]]
 
-<h1>13. Styling overlays</h1>
-In chapter 12, you used KML samples including styles, and the overlays were reflecting these styles.<br>
-This is not always the case. You may have content without style. Or you may want to get rid of defined styles and apply your own strategy.<br>
-<br>
-Example: YOURS service produces routes in KML format.<br>
-Here is a<br>
-<a href='http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&flat=52.215676&flon=5.963946&tlat=52.2573&tlon=6.1799'>http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&amp;flat=52.215676&amp;flon=5.963946&amp;tlat=52.2573&amp;tlon=6.1799</a>
+# 13. Styling overlays
+In chapter 12, you used KML samples including styles, and the overlays were reflecting these styles.
+This is not always the case. You may have content without style. Or you may want to get rid of defined styles and apply your own strategy.
 
-This KML contains no style at all, and all "visible" elements are set to false.<br>
-<br>
-So, what can we do?<br>
-<br>
-<h2>13.1 Default style</h2>
-First level of design customization is to specify a default style.<br>
-<br>
-You can use the simplified Style constructor where you just specify<br>
-<ul><li>a default Marker icon,<br>
-</li><li>a default line color and line width,<br>
-</li><li>and a default fill color</li></ul>
+Example: YOURS service produces routes in KML format.
+Here is a http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&flat=52.215676&flon=5.963946&tlat=52.2573&tlon=6.1799'>http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&amp;flat=52.215676&amp;flon=5.963946&amp;tlat=52.2573&amp;tlon=6.1799
 
-<pre><code>Drawable defaultMarker = getResources().getDrawable(R.drawable.marker_kml_point);<br>
-Bitmap defaultBitmap = ((BitmapDrawable)defaultMarker).getBitmap();<br>
-Style defaultStyle = new Style(defaultBitmap, 0x901010AA, 3.0f, 0x20AA1010);<br>
-</code></pre>
+This KML contains no style at all, and all "visible" elements are set to false.
 
-Then you specify this default style when building the overlays:<br>
-<pre><code>FolderOverlay kmlOverlay = (FolderOverlay)mKmlDocument.mKmlRoot.buildOverlay(map, defaultStyle, null, mKmlDocument);<br>
-</code></pre>
+So, what can we do?
 
-Everytime a Placemark has no style defined, the default style will be used to build its Overlay.<br>
-<br>
-<br>
-<h2>13.2 Advanced styling with the Styler</h2>
-<i>Available from OSMBonusPack v4.3</i>
+## 13.1 Default style
+First level of design customization is to specify a default style.
 
-If you need more advanced mechanisms, then you can specify a "Styler".<br>
-This is an interface providing methods to be applied to each kind of KML Feature or Geometry during the Overlays building.<br>
-<br>
-First step is to implement your Styler:<br>
-<pre><code>class MyKmlStyler implements KmlFeature.Styler {<br>
-}<br>
-</code></pre>
+You can use the simplified Style constructor where you just specify
+  * a default Marker icon,
+  * a default line color and line width,
+  * and a default fill color
 
-Then you write the methods.<br>
-Here is a LineString styler setting the width of the line according to its number of points:<br>
-<pre><code>@Override public void onLineString(Polyline polyline, KmlPlacemark kmlPlacemark, KmlLineString kmlLineString){<br>
-  polyline.setWidth(Math.max(kmlLineString.mCoordinates.size()/200.0f, 3.0f));<br>
-  polyline.setColor(Color.GREEN);<br>
-}<br>
-</code></pre>
+```java
+Drawable defaultMarker = getResources().getDrawable(R.drawable.marker_kml_point);
+Bitmap defaultBitmap = ((BitmapDrawable)defaultMarker).getBitmap();
+Style defaultStyle = new Style(defaultBitmap, 0x901010AA, 3.0f, 0x20AA1010);
+```
 
-If you have nothing to do, do nothing:<br>
-<pre><code>@Override public void onFeature(Overlay overlay, KmlFeature kmlFeature){}<br>
-</code></pre>
+Then you specify this default style when building the overlays:
+```java
+FolderOverlay kmlOverlay = (FolderOverlay)mKmlDocument.mKmlRoot.buildOverlay(map, defaultStyle, null, mKmlDocument);
+```
 
-Now you can use this styler when building overlays, this way:<br>
-<br>
-<pre><code>KmlFeature.Styler styler = new MyKmlStyler();<br>
-FolderOverlay kmlOverlay = (FolderOverlay)mKmlDocument.mKmlRoot.buildOverlay(map, null, styler, mKmlDocument);<br>
-</code></pre>
+Everytime a Placemark has no style defined, the default style will be used to build its Overlay.
 
-It's important to understand the styling strategy:<br>
-<ol><li>Is there is a styler, it is called, and NO other styling is applied.<br>
-</li><li>Else, if there is a style defined in the KML Feature, this style is applied.<br>
-</li><li>Else, if there is a default style specified, it is applied.<br>
-</li><li>Else, hard-coded default styling (quite ugly) is applied.</li></ol>
 
-It may happen that you would like to both use a Styler, AND still have access to standard styling. In this case, in the Styler methods, you can still call #applyDefaultStyling, which is available in most KML classes.<br>
-<br>
-In our example, if we have no particular style specificities for Points, we can define onPoint this way:<br>
-<pre><code>@Override public void onPoint(Marker marker, KmlPlacemark kmlPlacemark, KmlPoint kmlPoint) {<br>
-  kmlPoint.applyDefaultStyling(marker, mDefaultStyle, kmlPlacemark, mKmlDocument, map);<br>
-}<br>
-</code></pre>
-As you will notice, you will have to set some objects as class members (the default style, the KmlDocument).<br>
-<br>
-<h2>13.3 Setting-up KML Styles programmatically</h2>
-Note that you can also create Styles programmatically inside the KML structure:<br>
-<pre><code>Style panda_area = new Style(pandaBitmap, 0x901010AA, 3.0f, 0x2010AA10);<br>
-mKmlDocument.putStyle("panda_area", panda_area);<br>
-</code></pre>
+## 13.2 Advanced styling with the Styler
+**Available from OSMBonusPack v4.3**
 
-And you can assign a Style to KML features. For instance this way:<br>
-<pre><code>@Override public void onPoint(Marker marker, KmlPlacemark kmlPlacemark, KmlPoint kmlPoint) {<br>
-  if ("panda_area".equals(kmlPlacemark.getExtendedData("category")))<br>
-    kmlPlacemark.mStyle = "panda_area";<br>
-  kmlPoint.applyDefaultStyling(marker, mDefaultStyle, kmlPlacemark, mKmlDocument, map);<br>
-}<br>
-</code></pre>
+If you need more advanced mechanisms, then you can specify a "Styler".
+This is an interface providing methods to be applied to each kind of KML Feature or Geometry during the Overlays building.
 
-<h1>14. Grab overlays in KML structure, save KML locally</h1>
-You can "grab" an overlay and add it in an existing KML folder.<br>
-For example, we can grab the route shape overlay we built in chapter 1:<br>
-<pre><code>kmlDocument.mKmlRoot.addOverlay(roadOverlay, kmlDocument);<br>
-</code></pre>
+First step is to implement your Styler:
+```java
+class MyKmlStyler implements KmlFeature.Styler {
 
-This is working for Polyline overlays, but also for Markers, FolderOverlays and MarkerClusterers. If you put your road node markers in a roadNodes FolderOverlay (as we did for POI Markers in chapter 5), you can grab all of them once:<br>
-<pre><code>kmlDocument.mKmlRoot.addOverlay(roadNodes, kmlDocument);<br>
-</code></pre>
+}
+```
 
-And we can save the final result locally, in a KML file:<br>
-<pre><code>File localFile = kmlDocument.getDefaultPathForAndroid("my_route.kml");<br>
-kmlDocument.saveAsKML(localFile);<br>
-</code></pre>
+Then you write the methods.
+Here is a LineString styler setting the width of the line according to its number of points:
+```java
+@Override public void onLineString(Polyline polyline, KmlPlacemark kmlPlacemark, KmlLineString kmlLineString){
+  polyline.setWidth(Math.max(kmlLineString.mCoordinates.size()/200.0f, 3.0f));
+  polyline.setColor(Color.GREEN);
+}
+```
 
-The default path for KML files is in the external storage, in a "kml" directory.<br>
-Now, you have a "my_route.kml" file, containing the whole KML content loaded from a url in chapter 12, plus the route shape and route nodes of chapter 1.<br>
-<br>
-<h1>15. Loading and saving of GeoJSON content</h1>
+If you have nothing to do, do nothing:
+```java
+@Override public void onFeature(Overlay overlay, KmlFeature kmlFeature) {
+  
+}
+```
 
-<i>Available from OSMBonusPack v4.2.9</i>
+Now you can use this styler when building overlays, this way:
 
-<a href='http://en.wikipedia.org/wiki/GeoJSON'>GeoJSON</a> is more or less the JSON equivalent to KML.<br>
-Very easy to use in a HTML/JavaScript context, it rapidly reached a large audience.<br>
-<br>
-All KML objects support loading of GeoJSON content, and saving locally in GeoJSON format.<br>
-<br>
-Let save in GeoJSON the KML structure built in chapters 12 and 13:<br>
-<pre><code>File localFile = kmlDocument.getDefaultPathForAndroid("my_route.json");<br>
-kmlDocument.saveAsGeoJSON(localFile);<br>
-</code></pre>
+```java
+KmlFeature.Styler styler = new MyKmlStyler();
+FolderOverlay kmlOverlay = (FolderOverlay)mKmlDocument.mKmlRoot.buildOverlay(map, null, styler, mKmlDocument);
+```
 
-You can refer to <a href='GeoJSON.md'>GeoJSON</a> Wiki page for more details.<br>
-<br>
-Note that GeoJSON format doesn't provide styling attributes. So the chapter 13 above about styling will be very useful if you want to display GeoJSON content.<br>
-<br>
-<h1>Next step</h1>
-See you soon on <a href='Tutorial_5.md'>Tutorial_5</a>, to discover Map events handling, Polygons and GroundOverlays.
+It's important to understand the styling strategy:
+1. Is there is a styler, it is called, and NO other styling is applied.
+2. Else, if there is a style defined in the KML Feature, this style is applied.
+3. Else, if there is a default style specified, it is applied.
+4. Else, hard-coded default styling (quite ugly) is applied.
+
+It may happen that you would like to both use a Styler, AND still have access to standard styling. In this case, in the Styler methods, you can still call #applyDefaultStyling, which is available in most KML classes.
+
+In our example, if we have no particular style specificities for Points, we can define onPoint this way:
+```java
+@Override public void onPoint(Marker marker, KmlPlacemark kmlPlacemark, KmlPoint kmlPoint) {
+  kmlPoint.applyDefaultStyling(marker, mDefaultStyle, kmlPlacemark, mKmlDocument, map);
+}
+```
+As you will notice, you will have to set some objects as class members (the default style, the KmlDocument).
+
+## 13.3 Setting-up KML Styles programmatically
+Note that you can also create Styles programmatically inside the KML structure:
+```java
+Style panda_area = new Style(pandaBitmap, 0x901010AA, 3.0f, 0x2010AA10);
+mKmlDocument.putStyle("panda_area", panda_area);
+```
+
+And you can assign a Style to KML features. For instance this way:
+```java
+@Override public void onPoint(Marker marker, KmlPlacemark kmlPlacemark, KmlPoint kmlPoint) {
+  if ("panda_area".equals(kmlPlacemark.getExtendedData("category")))
+    kmlPlacemark.mStyle = "panda_area";
+  kmlPoint.applyDefaultStyling(marker, mDefaultStyle, kmlPlacemark, mKmlDocument, map);
+}
+```
+
+# 14. Grab overlays in KML structure, save KML locally
+You can "grab" an overlay and add it in an existing KML folder.
+For example, we can grab the route shape overlay we built in chapter 1:
+```java
+kmlDocument.mKmlRoot.addOverlay(roadOverlay, kmlDocument);
+```
+
+This is working for Polyline overlays, but also for Markers, FolderOverlays and MarkerClusterers. If you put your road node markers in a roadNodes FolderOverlay (as we did for POI Markers in chapter 5), you can grab all of them once:
+```java
+kmlDocument.mKmlRoot.addOverlay(roadNodes, kmlDocument);
+```
+
+And we can save the final result locally, in a KML file:
+```java
+File localFile = kmlDocument.getDefaultPathForAndroid("my_route.kml");
+kmlDocument.saveAsKML(localFile);
+```
+
+The default path for KML files is in the external storage, in a "kml" directory.
+Now, you have a "my_route.kml" file, containing the whole KML content loaded from a url in chapter 12, plus the route shape and route nodes of chapter 1.
+
+# 15. Loading and saving of GeoJSON content
+
+**Available from OSMBonusPack v4.2.9**
+
+[GeoJSON](http://en.wikipedia.org/wiki/GeoJSON) is more or less the JSON equivalent to KML.
+Very easy to use in a HTML/JavaScript context, it rapidly reached a large audience.
+
+All KML objects support loading of GeoJSON content, and saving locally in GeoJSON format.
+
+Let save in GeoJSON the KML structure built in chapters 12 and 13:
+```java
+File localFile = kmlDocument.getDefaultPathForAndroid("my_route.json");
+kmlDocument.saveAsGeoJSON(localFile);
+```
+
+You can refer to [[GeoJSON|GeoJSON]] Wiki page for more details.
+
+Note that GeoJSON format doesn't provide styling attributes. So the chapter 13 above about styling will be very useful if you want to display GeoJSON content.
+
+# Next step
+See you soon on [[Tutorial_5|Tutorial_5]], to discover Map events handling, Polygons and GroundOverlays.

@@ -1,23 +1,21 @@
 Note: sources of these tutorials can be found in the [OSMBonusPackTuto](http://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMBonusPackTuto) project. But of course and as usual, we strongly recommend that you follow the tutorials, and build the code yourself.
 
-
-# Important note about network calls #
+# Important note about network calls
 For clarity and simplicity, in these tutorials, we do all API calls in the main thread.
 
 Normally, for network calls, this is not recommended at all: we should use threads and asynchronous tasks.
 Even worst, since Honeycomb SDK (3.0), it is not allowed to make a network call in the main thread (thanks to the "StrictMode.ThreadPolicy" default settings, a NetworkOnMainThreadException exception will be raised).
 
 So:
-  1. For these tutorials, target an SDK earlier than 3.0
-  1. Once you have played with the tutos and want to work on your real app, have a look at the OSMNavigator source code, where network calls are done in async tasks.
+1. For these tutorials, target an SDK earlier than 3.0
+2. Once you have played with the tutos and want to work on your real app, have a look at the OSMNavigator source code, where network calls are done in async tasks.
 
-
-# Introduction #
-To set-up your project, see [HowToInclude](HowToInclude.md) wiki page.
+# Introduction
+To set-up your project, see [[HowToInclude|HowToInclude]] wiki page.
 
 Then, let's start with a super-simple Android application using osmdroid, and displaying a map in an activity. Typically, that:
 
-```
+```java
 public class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle savedInstanceState) {
@@ -37,7 +35,7 @@ public class MainActivity extends Activity {
 ```
 
 And its "main.xml" layout, with the map:
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
         xmlns:tools="http://schemas.android.com/tools"
@@ -52,7 +50,7 @@ And its "main.xml" layout, with the map:
 </LinearLayout>
 ```
 
-# 0. Using the Marker overlay #
+# 0. Using the Marker overlay
 As we will make a large usage of OSMBonusPack Marker in those tutorials, let's start with a quick presentation.
 
 First of all, you MUST put in your project res directory all resources needed for the default InfoWindow or "bubble":
@@ -73,19 +71,19 @@ map.getOverlays().add(startMarker);
 ```
 
 You will certainly notice that 2 Marker classes are available: one in osmdroid, and one in OSMBonusPack. Of course, you need to import the OSMBonusPack one:
-```
+```java
 import org.osmdroid.bonuspack.overlays.Marker;
 ```
 
 And we refresh the map. Yes, we will not repeat it everytime, but in order to see your changes, you need to refresh the map - this way:
-```
+```java
 map.invalidate();
 ```
 
 Give it a try. You should see the default osmdroid marker icon. Clicking on it opens an empty cartoon-bubble.
 
 Now we can improve a little bit, changing the icon, and setting a title to be shown in the bubble:
-```
+```java
 startMarker.setIcon(getResources().getDrawable(R.drawable.ic_launcher));
 startMarker.setTitle("Start point");
 ```
@@ -94,4 +92,4 @@ startMarker.setTitle("Start point");
 
 - Refresh the map!
 
-- Okay, you got it. Now, let's start with really new stuff: routes and directions, in [Tutorial\_1](Tutorial_1.md)
+- Okay, you got it. Now, let's start with really new stuff: routes and directions, in [[Tutorial_1|Tutorial_1]].

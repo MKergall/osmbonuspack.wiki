@@ -1,9 +1,9 @@
-# Prerequisites #
+# Prerequisites
 You should be familiar with Android SDK.
 
 In the explanations, we assume that you are using Eclipse, and that you have an Android project created.
 
-# First steps #
+# First steps
 First of all, you must include osmdroid library in your Android project.
 Refer to [osmdroid](https://github.com/osmdroid/osmdroid) documentation.
 
@@ -20,7 +20,7 @@ Take care to:
 Done? OK. So, there are 2 ways to include OSMBonusPack, each one with pros and cons.
 
 
-# 1. Simple way - Including osmbonuspack.jar #
+# 1. Simple way - Including osmbonuspack.jar
 [Download](http://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads) the latest version of osmbonuspack.jar
 
 Copy it in the "libs" directory of your project, with osmdroid.jar.
@@ -48,7 +48,7 @@ If you are going to use standard OSMBonusPack "bubbles", browse the source, go t
     * drawable-mpi/moreinfo\_arrow.png
     * drawable-mpi/moreinfo\_arrow\_pressed.png
 
-# 2. Set-up OSMBonusPack as an Android library project #
+# 2. Set-up OSMBonusPack as an Android library project
 Checkout OSMBonusPack project from the SVN repository and set it up as an "Android library" project in your Eclipse workspace.
 Then, in the properties of your application project, in the Android section, add OSMBonusPack as a library.
 

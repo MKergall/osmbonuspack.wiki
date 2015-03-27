@@ -1,13 +1,11 @@
-
-
-# Introduction #
-_GeoJSON support is available from OSMBonusPack v4.2.9._
+# Introduction
+**GeoJSON support is available from OSMBonusPack v4.2.9.**
 
 In OSMBonusPack, support for GeoJSON is done through KML objects.
 
 We assume the reader understand both the [GeoJSON concepts](http://geojson.org/geojson-spec.html) and the [KML concepts](https://developers.google.com/kml/documentation/kmlreference).
 
-# Mapping between GeoJSON types and KML classes #
+# Mapping between GeoJSON types and KML classes
 
 The table below shows the mapping in both ways between GeoJSON types and KML classes:
 
@@ -30,15 +28,16 @@ So, at saving, if your KmlFolder contains recursively other KmlFolder, this hier
 
 Nested GeometryCollections are fully supported, as nested KmlMultiGeometry.
 
-# GeoJSON properties, KML attributes and KML ExtendedData #
+# GeoJSON properties, KML attributes and KML ExtendedData
 
 KML Placemark "id" attribute is handled (at loading and saving) as GeoJSON Feature "id".
 
 KML Placemark "name" attribute is handled (at loading and saving) as the GeoJSON Feature property "name".
 
 Exemple:
-```
-{ "type": "Feature",
+```json
+{ 
+  "type": "Feature",
   "id": "NYC",
   "geometry": {"type": "Point", "coordinates": [102.0, 0.5]},
   "properties": {"name": "New-York City"}
@@ -53,13 +52,13 @@ KML ExtendedData of other classes are not saved in GeoJSON.
 
 And other KML attributes, like description or style information, are not saved in GeoJSON.
 
-# Coordinates reference system #
+# Coordinates reference system
 Only WGS84 is supported. All longitude and latitude values are assumed to be in decimal degrees.
 
-# Limits #
+# Limits
 As for KML, the only technical limits are about memory and time.
 
-For memory, you will find the same limits than [KML](KML.md), related to memory heap on Android.
+For memory, you will find the same limits than [[KML]], related to memory heap on Android.
 
 For time: performance for GeoJSON loading should be significantly slower than for its KML equivalent. There are 2 reasons:
   * The GSON library which is used - even if better than the standard JSON lib included in the Android SDK - is not as efficient as the standard XML SAX parser.
