@@ -12,7 +12,7 @@ However, nowadays, for modern map-based applications, we want more! So, here com
 # Routes and Directions
 Probably the most desired feature. OSMBonusPack provides a set of classes to get routes, with turn-by-turn information and route shape:
 
-[RoadManagers]([[Tutorial_1]]) retrieve roads from a variety of service providers. Currently supported:
+[RoadManagers](Tutorial_1) retrieve roads from a variety of service providers. Currently supported:
 
 * OSRMRoadManager, using [OSRM](http://project-osrm.org/) service
 * GraphHopperRoadManager, using [GraphHopper](http://graphhopper.com/) online service
