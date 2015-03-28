@@ -100,7 +100,7 @@ CacheManager allows to download tiles on areas, for later off-line usage. This f
 CacheManager also provides various utilities for managing the osmdroid cache: usage, capacity, cleaning.
 
 # Next steps
-* See [[HowToInclude]] the lib in your project
-* Follow the [[Tutorial_0]]
+* See [How To Include](HowToInclude) the lib in your project
+* Follow the [Tutorials](Tutorial_0)
 * Look at (or checkout) [OSMNavigator](https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator) source to see how to use these classes in common use cases
 * Download the javadoc to get detailed information on the API.
