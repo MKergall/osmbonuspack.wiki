@@ -71,7 +71,7 @@ In chapter 12, you used KML samples including styles, and the overlays were refl
 This is not always the case. You may have content without style. Or you may want to get rid of defined styles and apply your own strategy.
 
 Example: YOURS service produces routes in KML format.
-Here is a http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&flat=52.215676&flon=5.963946&tlat=52.2573&tlon=6.1799'>http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&amp;flat=52.215676&amp;flon=5.963946&amp;tlat=52.2573&amp;tlon=6.1799
+Here is a sample: http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&flat=52.215676&flon=5.963946&tlat=52.2573&tlon=6.1799'>http://www.yournavigation.org/api/1.0/gosmore.php?format=kml&amp;flat=52.215676&amp;flon=5.963946&amp;tlat=52.2573&amp;tlon=6.1799
 
 This KML contains no style at all, and all "visible" elements are set to false.
 
@@ -136,7 +136,8 @@ FolderOverlay kmlOverlay = (FolderOverlay)mKmlDocument.mKmlRoot.buildOverlay(map
 ```
 
 It's important to understand the styling strategy:
-1. Is there is a styler, it is called, and NO other styling is applied.
+
+1. If there is a styler, it is called, and NO other styling is applied.
 2. Else, if there is a style defined in the KML Feature, this style is applied.
 3. Else, if there is a default style specified, it is applied.
 4. Else, hard-coded default styling (quite ugly) is applied.
