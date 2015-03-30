@@ -6,3 +6,13 @@ If you are using or planning to use this pack, please let a comment here, giving
 It will take you 2 minutes, and will provide you 2 advantages:
   * Advertisement about your application (for free!)
   * Help the (reduced) OSMBonusPack development team to remain motivated for working on this project, providing support and improvements (for free!).
+
+
+# Applications using OSMBonusPack: 
+
+https://code.google.com/p/osmbonuspack/wiki/ApplicationsUsingOSMBonusPack
+
+Applications available on Google Play:
+* [Guia Alhambra Granavisión](https://play.google.com/store/apps/details?id=com.granavision.android)
+* [Деловой Киров](https://play.google.com/store/apps/details?id=ru.normakirov.dknorma)
+* [GiveMeALift](https://play.google.com/store/apps/details?id=net.givemealift)
