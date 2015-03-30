@@ -8,7 +8,7 @@ It will take you 2 minutes, and will provide you 2 advantages:
   * Help the (reduced) OSMBonusPack development team to remain motivated for working on this project, providing support and improvements (for free!).
 
 
-# Applications using OSMBonusPack: 
+# Applications using OSMBonusPack
 
 https://code.google.com/p/osmbonuspack/wiki/ApplicationsUsingOSMBonusPack
 
