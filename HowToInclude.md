@@ -21,7 +21,7 @@ Done? OK. So, there are 2 ways to include OSMBonusPack, each one with pros and c
 
 
 # 1. Simple way - Including osmbonuspack.jar
-[Download](http://code.google.com/p/osmbonuspack/source/browse/#svn%2FBonusPackDownloads) the latest version of osmbonuspack.jar
+[Download](https://github.com/MKergall/osmbonuspack/releases) the latest version of osmbonuspack.jar
 
 Copy it in the "libs" directory of your project, with osmdroid.jar.
 
@@ -34,9 +34,9 @@ Following exactly the same method, you will also have to add the following libs:
   * The Google-gson parser: [gson-2.2.4.jar](https://code.google.com/p/google-gson/downloads/list)
   * The Apache Commons Lang: [commons-lang3-3.3.2.jar](http://commons.apache.org/proper/commons-lang/)
 
-You can get them [here](https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMBonusPack%2Flibs).
+You can get them [here](https://github.com/MKergall/osmbonuspack/tree/master/OSMBonusPack/libs).
 
-If you are going to use standard OSMBonusPack "bubbles", browse the source, go to trunk/OSMNavigator and download in your project resources the following files:
+If you are going to use standard OSMBonusPack "bubbles", browse the source, go to OSMNavigator code repository, and download in your project resources the following files:
   * For a white bubble:
     * drawable-mpi/bonuspack\_bubble.9.png
     * layout/bonuspack\_bubble.xml
