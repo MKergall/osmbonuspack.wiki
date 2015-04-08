@@ -114,7 +114,7 @@ Long-press on a KML Point marker to drag it at another location.
 The options to display a map when offline are described below.
 Note that when offline, you will have no search and no routing.
 
-## Using MOBAC
+### Using MOBAC
 You can create maps using [MOBAC](http://mobac.sourceforge.net). Most MOBAC formats mentionning "osmdroid" should be supported. Use Osmdroid ZIP format if you don't care.
 You can refer to this [StackOverflow answer](http://stackoverflow.com/questions/22862534/download-maps-for-osmdroid/22868462#22868462) for more details.
 
