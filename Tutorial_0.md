@@ -23,12 +23,12 @@ public class MainActivity extends Activity {
         setContentView(R.layout.main);
         MapView map = (MapView) findViewById(R.id.map);
         map.setTileSource(TileSourceFactory.MAPNIK);
-	map.setBuiltInZoomControls(true);
-	map.setMultiTouchControls(true);
+        map.setBuiltInZoomControls(true);
+        map.setMultiTouchControls(true);
 
         GeoPoint startPoint = new GeoPoint(48.13, -1.63);
         IMapController mapController = map.getController();
-	mapController.setZoom(9);
+        mapController.setZoom(9);
         mapController.setCenter(startPoint);
     }
 }
