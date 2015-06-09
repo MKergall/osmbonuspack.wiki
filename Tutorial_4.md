@@ -66,9 +66,7 @@ map.zoomToBoundingBox(bb);
 Well, in fact, there is a known issue in osmdroid: you cannot call map.zoomToBoundingBox() in onCreate. 
 What you can do is centering this way: 
 ```java
-map.getController().setCenter(new GeoPoint(
-	bb.getLatSouthE6()+bb.getLatitudeSpanE6()/2, 
-	bb.getLonWestE6()+bb.getLongitudeSpanE6()/2));
+map.getController().setCenter(bb.getCenter());
 ```
 
 The result when loading "Paris Tour" URL:
