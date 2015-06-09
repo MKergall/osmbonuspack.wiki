@@ -59,7 +59,16 @@ Now give this a try.
 
 You see nothing? Try to move your map at the right place. Or set automatically the view on the whole stuff, using its bounding box:
 ```java
-map.zoomToBoundingBox(kmlDocument.mKmlRoot.getBoundingBox());
+BoundingBoxE6 bb = kmlDocument.mKmlRoot.getBoundingBox()
+map.zoomToBoundingBox(bb);
+```
+
+Well, in fact, there is a known issue in osmdroid: you cannot call map.zoomToBoundingBox() in onCreate. 
+What you can do is centering this way: 
+```java
+map.getController().setCenter(new GeoPoint(
+	bb.getLatSouthE6()+bb.getLatitudeSpanE6()/2, 
+	bb.getLonWestE6()+bb.getLongitudeSpanE6()/2));
 ```
 
 The result when loading "Paris Tour" URL:
