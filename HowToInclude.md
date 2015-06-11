@@ -1,9 +1,11 @@
 # Prerequisites
 You should be familiar with Android SDK.
 
+# 1. Using Eclipse
+
 In the explanations, we assume that you are using Eclipse, and that you have an Android project created.
 
-# First steps
+## First steps
 First of all, you must include osmdroid library in your Android project.
 Refer to [osmdroid](https://github.com/osmdroid/osmdroid) documentation.
 
@@ -19,8 +21,7 @@ Take care to:
 
 Done? OK. So, there are 2 ways to include OSMBonusPack, each one with pros and cons.
 
-
-# 1. Simple way - Including osmbonuspack.jar
+## Including osmbonuspack.jar
 [Download](https://github.com/MKergall/osmbonuspack/releases) the latest version of osmbonuspack.jar
 
 Copy it in the "libs" directory of your project, with osmdroid.jar.
@@ -48,8 +49,22 @@ If you are going to use standard OSMBonusPack "bubbles", browse the source, go t
     * drawable-mpi/moreinfo\_arrow.png
     * drawable-mpi/moreinfo\_arrow\_pressed.png
 
-# 2. Set-up OSMBonusPack as an Android library project
-Checkout OSMBonusPack project from the SVN repository and set it up as an "Android library" project in your Eclipse workspace.
-Then, in the properties of your application project, in the Android section, add OSMBonusPack as a library.
+# 2. Using Android Studio
+Migration of the repo to Android Studio is on its way. 
 
-Then download needed files in your project resources, as described in Chapter 1 above.
+In the meantime, you can still add the lib as a jar. Proceed as for Eclipse (see above): 
+- download osmbonuspack.jar, 
+- copy it to your project libs directory. 
+- copy all needed resource files. 
+
+In your build.gradle, you can set the following dependencies: 
+
+    dependencies {
+        compile files('libs/osmbonuspack.jar')
+        compile 'com.android.support:support-v4:18.0.0'
+        compile 'com.google.code.gson:gson:2.2.4'
+        compile 'org.osmdroid:osmdroid-android:4.3'
+        compile 'org.apache.commons:commons-lang3:3.3.2'
+        compile files('libs/slf4j-android-1.5.8.jar')
+    }
+
