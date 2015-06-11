@@ -54,8 +54,8 @@ Migration of the repo to Android Studio is on its way.
 
 In the meantime, you can still add the lib as a jar. Proceed as for Eclipse (see above): 
 - download osmbonuspack.jar, 
-- copy it to your project libs directory. 
-- copy all needed resource files. 
+- create a "libs" directory at the root of your project, and copy osmbonuspack.jar inside. 
+- copy all needed resource files, as described above. 
 
 In your build.gradle, you can set the following dependencies: 
 
@@ -65,6 +65,6 @@ In your build.gradle, you can set the following dependencies:
         compile 'com.google.code.gson:gson:2.2.4'
         compile 'org.osmdroid:osmdroid-android:4.3'
         compile 'org.apache.commons:commons-lang3:3.3.2'
-        compile files('libs/slf4j-android-1.5.8.jar')
+        compile 'org.slf4j:slf4j-simple:1.5.8'
     }
 
