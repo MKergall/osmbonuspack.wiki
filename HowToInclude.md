@@ -3,9 +3,8 @@ You should be familiar with Android SDK.
 
 # 1. Using Eclipse
 
-In the explanations, we assume that you are using Eclipse, and that you have an Android project created.
+We assume that you have an Android project created. 
 
-## First steps
 First of all, you must include osmdroid library in your Android project.
 Refer to [osmdroid](https://github.com/osmdroid/osmdroid) documentation.
 
@@ -19,9 +18,8 @@ Take care to:
   * configure the Build Path of your project so that osmdroid.jar appears in the "Referenced Libraries"
   * set-up the permissions required by osmdroid in your AndroidManifest.xml (OSMBonusPack doesn't requires anything more than osmdroid).
 
-Done? OK. So, there are 2 ways to include OSMBonusPack, each one with pros and cons.
+Done? OK. Now you have to include the lib. 
 
-## Including osmbonuspack.jar
 [Download](https://github.com/MKergall/osmbonuspack/releases) the latest version of osmbonuspack.jar
 
 Copy it in the "libs" directory of your project, with osmdroid.jar.
@@ -35,7 +33,7 @@ Following exactly the same method, you will also have to add the following libs:
   * The Google-gson parser: [gson-2.2.4.jar](https://code.google.com/p/google-gson/downloads/list)
   * The Apache Commons Lang: [commons-lang3-3.3.2.jar](http://commons.apache.org/proper/commons-lang/)
 
-You can get them [here](https://github.com/MKergall/osmbonuspack/tree/master/OSMBonusPack/libs).
+You can get all of them [here](https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMBonusPack%2Flibs).
 
 If you are going to use standard OSMBonusPack "bubbles", browse the source, go to OSMNavigator code repository, and download in your project resources the following files:
   * For a white bubble:
@@ -50,14 +48,14 @@ If you are going to use standard OSMBonusPack "bubbles", browse the source, go t
     * drawable-mpi/moreinfo\_arrow\_pressed.png
 
 # 2. Using Android Studio
-Migration of the repo to Android Studio is on its way. 
+Migration of the repo to Android Studio is on its way. The goal is to provide the lib as an aar. We also plan to make it available at Maven Central. 
 
 In the meantime, you can still add the lib as a jar. Proceed as for Eclipse (see above): 
 - download osmbonuspack.jar, 
 - create a "libs" directory at the root of your project, and copy osmbonuspack.jar inside. 
 - copy all needed resource files, as described above. 
 
-In your build.gradle, you can set the following dependencies: 
+No need to copy other libraries. In your build.gradle, thanks to the magic of Maven, just set the following dependencies: 
 
     dependencies {
         compile files('libs/osmbonuspack.jar')
