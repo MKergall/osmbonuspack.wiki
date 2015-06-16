@@ -48,21 +48,31 @@ If you are going to use standard OSMBonusPack "bubbles", browse the source, go t
     * drawable-mpi/moreinfo\_arrow\_pressed.png
 
 # 2. Using Android Studio
-Migration of the repo to Android Studio is on its way. The goal is to provide the lib as an aar. We also plan to make it available at Maven Central. 
+From v5.2, the OSMBonusPack library is now available as an AAR. 
+It is not yet available at Maven Central. 
 
-In the meantime, you can still add the lib as a jar. Proceed as for Eclipse (see above): 
-- download osmbonuspack.jar, 
-- create a "libs" directory at the root of your project, and copy osmbonuspack.jar inside. 
-- copy all needed resource files, as described above. 
+- In Releases, download OSMBonusPack-release-v5.2.aar
+- create a "libs" directory at the root of your project, and copy the file inside. 
+- No need to copy default resources, as they are already included in the AAR. 
+- No need to copy other libraries. 
 
-No need to copy other libraries. In your build.gradle, thanks to the magic of Maven, just set the following dependencies: 
+In your build.gradle, add the following lines:
+
+    repositories {
+        mavenCentral()
+        flatDir {
+          dirs 'libs'
+        }
+    }
+
+Then set the following dependencies: 
 
     dependencies {
-        compile files('libs/osmbonuspack.jar')
-        compile 'com.android.support:support-v4:18.0.0'
-        compile 'com.google.code.gson:gson:2.2.4'
+        compile(name:'OSMBonusPack-release-v5.2', ext:'aar')
         compile 'org.osmdroid:osmdroid-android:4.3'
+        compile 'org.slf4j:slf4j-android:1.6.1-RC1'
+        compile "com.android.support:support-v4:22.2.0"
         compile 'org.apache.commons:commons-lang3:3.3.2'
-        compile 'org.slf4j:slf4j-simple:1.5.8'
+        compile 'com.google.code.gson:gson:2.3'
     }
 
