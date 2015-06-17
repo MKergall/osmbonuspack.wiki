@@ -84,15 +84,18 @@ First, create a new class CustomInfoWindow which inherits from MarkerInfoWindow 
 ```java
 public class CustomInfoWindow extends MarkerInfoWindow {
 	public CustomInfoWindow(MapView mapView) {
-		super(R.layout.bonuspack_bubble, mapView);
+		super(org.osmdroid.bonuspack.R.layout.bonuspack_bubble, mapView);
 	}
 }
 ```
 
-Then, the "more info" button. In fact, our default bubble layouts already have a hidden "more info" button. So we just have to get it.
+Note the syntax: org.osmdroid.bonuspack.R.layout.bonuspack_bubble
+to specify the bonuspack_bubble layout included in the OSMBonusPack AAR. 
+
+Then, the "more info" button. In fact, our default bubble layout already has a hidden "more info" button. So we just have to get it.
 In the constructor:
 ```java
-Button btn = (Button)(mView.findViewById(R.id.bubble_moreinfo));
+Button btn = (Button)(mView.findViewById(org.osmdroid.bonuspack.R.id.bubble_moreinfo));
 ```
 
 Of course, you are free to define your own layout, and put as many buttons you want, with the look&feel you want. We will see how to do that in chapter 9.
@@ -112,7 +115,7 @@ In our case, as our "more info" button is hidden in our layout, we have to show 
 ```java
 @Override public void onOpen(Object item){
 	super.onOpen(item);
-	mView.findViewById(R.id.bubble_moreinfo).setVisibility(View.VISIBLE);
+	mView.findViewById(org.osmdroid.bonuspack.R.id.bubble_moreinfo).setVisibility(View.VISIBLE);
 }
 ```
 
@@ -176,7 +179,7 @@ Open again your CustomInfoWindow.onOpen method.
 
 We first have to retrieve the target image view in which the image will be displayed:
 ```java
-ImageView imageView = (ImageView)mView.findViewById(R.id.bubble_image);
+ImageView imageView = (ImageView)mView.findViewById(org.osmdroid.bonuspack.R.id.bubble_image);
 ```
 
 And then we call the async image fetching:
@@ -187,9 +190,9 @@ mSelectedPoi.fetchThumbnailOnThread(imageView);
 Much better, isn't it?
 
 # 9. Creating your own bubble layout
-Two standard layouts are provided and can be found in OSMNavigator/res/layout directory:
-  * bonuspack\_bubble.xml, which is the default layout
-  * bonuspack\_bubble\_black.xml
+A default layout (grey background) is incuded in the OSMBonusPack AAR: bonuspack\_bubble.xml
+
+An alternative layout (black background) is available in OSMNavigator/res/layout directory: bonuspack\_bubble\_black.xml
 
 You can build and use your own bubble layouts, but some components are mandatory if you want to use them with a MarkerInfoWindow:
   * a TextView with id: bubble\_title
