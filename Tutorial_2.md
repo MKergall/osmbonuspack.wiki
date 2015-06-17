@@ -199,6 +199,7 @@ You can build and use your own bubble layouts, but some components are mandatory
   * a TextView with id: bubble\_description
   * a TextView with id: bubble\_subdescription
   * an ImageView with id: bubble\_image
+
 Take care to respect the exact spelling of these ids.
 If you don't need these components, each one can be in status hidden or gone.
 
