@@ -1,4 +1,4 @@
-Note: sources of these tutorials can be found in the [OSMBonusPackTuto](http://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMBonusPackTuto) project. But of course and as usual, we strongly recommend that you follow the tutorials, and build the code yourself.
+Note: sources of these tutorials can be found in the [OSMBonusPackTuto](https://github.com/MKergall/osmbonuspack/tree/master/OSMBonusPackTuto) project. But of course and as usual, we strongly recommend that you follow the tutorials, and build the code yourself.
 
 # Important note about network calls
 For clarity and simplicity, in these tutorials, we do all API calls in the main thread.
@@ -53,16 +53,18 @@ And its "main.xml" layout, with the map:
 # 0. Using the Marker overlay
 As we will make a large usage of OSMBonusPack Marker in those tutorials, let's start with a quick presentation.
 
-First of all, you MUST put in your project res directory all resources needed for the default InfoWindow or "bubble":
+## Prerequisite for jar
+If you are using the osmbonuspack.jar lib, you MUST put in your project res directory all resources needed for the default InfoWindow or "bubble":
   * in your res/layout: bonuspack\_bubble.xml
   * in res/drawable-mpi:
     * bonuspack\_bubble.9.png
     * moreinfo\_arrow.png
     * moreinfo\_arrow\_pressed.png
   * in res/drawable: btn\_moreinfo.xml
-You will find all those resources in [OSMNavigator res directory](http://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator%2Fres). Just copy/paste them in your own project.
+You will find all those resources in [OSMBonusPack res directory](https://github.com/MKergall/osmbonuspack/tree/master/OSMBonusPack/src/main/res). Just copy/paste them in your own project.
 
-Now, back to the code. We create a Marker, we screw it at the start point, we set its "anchor" at bottom-center, and we add this Marker to the map's overlays:
+## Back to the code
+We create a Marker, we screw it at the start point, we set its "anchor" at bottom-center, and we add this Marker to the map's overlays:
 ```
 Marker startMarker = new Marker(map);
 startMarker.setPosition(startPoint);
