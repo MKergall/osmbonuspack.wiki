@@ -87,7 +87,7 @@ map.invalidate();
 
 And as Polygon supports bubbles, let's add one:
 ```java
-circle.setInfoWindow(new BasicInfoWindow(R.layout.bonuspack_bubble, map));
+circle.setInfoWindow(new BasicInfoWindow(org.osmdroid.bonuspack.R.layout.bonuspack_bubble, map));
 circle.setTitle("Centered on "+p.getLatitude()+","+p.getLongitude());
 ```
 
