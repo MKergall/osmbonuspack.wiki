@@ -33,7 +33,7 @@ Also provided, very useful route-related utilities:
 # Markers with cartoon-bubble
 The [Marker](Tutorial_0) overlay mimics as much as possible its Google Maps V2 equivalent.
 
-It supports the now classical "cartoon-bubble" or InfoWindow. Two standard bubble layouts are provided in the demo application, each one with its NinePatch background. You can use your own, and contributors are strongly encouraged to share some nice alternatives...
+It supports the now classical "cartoon-bubble" or InfoWindow. Two standard bubble layouts are provided, each one with its NinePatch background. You can use your own, and contributors are strongly encouraged to share some nice alternatives...
 
 This Marker also supports drag events, transparency, rotation, and so on.
 
@@ -47,9 +47,9 @@ The FolderOverlay has no Google Maps counterpart. It is a container for other ov
 # Marker Clustering
 Marker Clustering is the now classical solution to the "Too Many Markers Problem".
 
-[GridMarkerClusterer](Tutorial_3) displays all Markers which are close together as a single icon - adapting the clustering to the zoom level.
+[RadiusMarkerClusterer](Tutorial_3) displays all Markers which are close together as a single icon - adapting the clustering to the zoom level.
 
-It has been designed to be as simple to use as possible. Basically, you just have to create a GridMarkerClusterer, add it to your map overlays, and put your Markers inside.
+It has been designed to be as simple to use as possible. Basically, you just have to create a RadiusMarkerClusterer, add it to your map overlays, and put your Markers inside.
 
 You can easily customize its look&feel (cluster icon, cluster size, text style and positionning,...).
 
