@@ -61,6 +61,7 @@ If you are using the osmbonuspack.jar lib, you MUST put in your project res dire
     * moreinfo\_arrow.png
     * moreinfo\_arrow\_pressed.png
   * in res/drawable: btn\_moreinfo.xml
+
 You will find all those resources in [OSMBonusPack res directory](https://github.com/MKergall/osmbonuspack/tree/master/OSMBonusPack/src/main/res). Just copy/paste them in your own project.
 
 ## Back to the code
