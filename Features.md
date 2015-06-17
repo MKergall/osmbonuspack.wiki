@@ -102,5 +102,5 @@ CacheManager also provides various utilities for managing the osmdroid cache: us
 # Next steps
 * See [How To Include](HowToInclude) the lib in your project
 * Follow the [Tutorials](Tutorial_0)
-* Look at (or checkout) [OSMNavigator](https://code.google.com/p/osmbonuspack/source/browse/#svn%2Ftrunk%2FOSMNavigator) source to see how to use these classes in common use cases
+* Look at (or clone) [OSMNavigator](https://github.com/MKergall/osmbonuspack/tree/master/OSMNavigator) source to see how to use these classes in common use cases
 * Download the javadoc to get detailed information on the API.
