@@ -51,7 +51,7 @@ If you are going to use standard OSMBonusPack "bubbles", browse the source, go t
 From v5.2, the OSMBonusPack library is now available as an AAR. 
 It is not yet available at Maven Central. 
 
-- In Releases, download osmbonuspack_v5.2.aar
+- In Releases, download the latest osmbonuspack.aar file (osmbonuspack_v5.3.aar)
 - create a "libs" directory at the root of your project, and copy the file inside. 
 - No need to copy default resources for bubbles, as they are already included in the AAR. 
 - No need to copy other libraries. 
@@ -68,7 +68,7 @@ In your build.gradle, add the following lines:
 Then set the following dependencies: 
 
     dependencies {
-        compile(name:'osmbonuspack_v5.2', ext:'aar')
+        compile(name:'osmbonuspack_v5.3', ext:'aar')
         compile 'org.osmdroid:osmdroid-android:4.3'
         compile 'org.slf4j:slf4j-android:1.6.1-RC1'
         compile "com.android.support:support-v4:22.2.0"
