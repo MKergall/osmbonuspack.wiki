@@ -32,8 +32,7 @@ Issues:
   * Some start/end points "in the green" will lead to no-route answer
   * The set of available directions is a little bit short. No "Enter/merge", or "Take exit lane on the left/on the right" for instance.
   * In the demo service, no bicycle or pedestrian routing.
-
-OSRM project is quite new and very active, these issues may be fixed soon.
+Pros: support for alternate routes. 
 
 # MapQuest
 Issues:
@@ -42,8 +41,6 @@ Issues:
   * API Key to request (but free, and quite easy to obtain)
 
 # GraphHopper
-The newcomer. At the time of writing (August 2014), it is still in alpha phase, and support in OSMBonusPack has just been added.
-
 Issues:
   * API Key to request to use the public service (not so easy to obtain - need direct contact with the author)
   * The set of available directions is a little bit short.
