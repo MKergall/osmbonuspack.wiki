@@ -68,7 +68,7 @@ In your build.gradle, add the following lines:
 Then set the following dependencies: 
 
     dependencies {
-        compile(name:'osmbonuspack_v5.3', ext:'aar')
+        compile(name:'osmbonuspack_v5.4', ext:'aar')
         compile 'org.osmdroid:osmdroid-android:4.3'
         compile 'org.slf4j:slf4j-android:1.6.1-RC1'
         compile "com.android.support:support-v4:22.2.0"
