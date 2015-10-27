@@ -43,7 +43,7 @@ Issues:
 
 # GraphHopper
 Issues:
-  * API Key to request to use the public service (not so easy to obtain - need direct contact with the author)
+  * API Key to request to use the public service (request online. Free-package available, at least for development)
   * The set of available directions is a little bit short.
 
 Pros:
