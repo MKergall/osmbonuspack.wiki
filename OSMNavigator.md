@@ -1,6 +1,6 @@
 # Introduction
 
-[OSMNavigator](https://github.com/MKergall/osmbonuspack/releases/download/v5.1/OSMNavigator_v5.1.apk.zip) is a generic map application for Android, based on OSMBonusPack library. It is simple and compact.
+OSMNavigator is a generic map application for Android, based on OSMBonusPack library. It is simple and compact.
 
 It can be downloaded on [Google Play](https://play.google.com/store/apps/details?id=com.osmnavigator).
 
@@ -63,6 +63,9 @@ In the Features text field, you can type "wikipedia". This will search for geolo
 
 ## Searching for Pictures
 In the Features text field, you can type "picasa" or "flickr". This will search for geolocalized pictures from these services.
+
+## Sharing your position with your friends
+! New feature ! 
 
 ## KML Toolbox
 In the options menu, the "KML Toolbox" item is the entry point for handling KML layer.
