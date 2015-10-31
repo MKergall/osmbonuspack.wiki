@@ -66,6 +66,15 @@ In the Features text field, you can type "picasa" or "flickr". This will search 
 
 ## Sharing your position with your friends
 ! New feature ! 
+In the options menu, select "Share with Friends" item. 
+In the form, set: 
+- Your nickname. This is the name that your friends will see. 
+- The name of the group you want to belong. You will see the position of all users belonging to this group. And all users belonging to this group will see your position. So choose a group name according to the level of privacy you want. 
+- Optionaly, a message to the group. 
+Then Start Sharing. 
+
+While you are sharing, the "Friends" button appears in the bottom right of the screen. Press this button to list all current members of the group. 
+Sharing is active until you select "Stop Sharing" item in the options menu. 
 
 ## KML Toolbox
 In the options menu, the "KML Toolbox" item is the entry point for handling KML layer.
