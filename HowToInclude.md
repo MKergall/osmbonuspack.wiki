@@ -8,9 +8,10 @@ We assume that you have an Android project created.
 First of all, you must include osmdroid library in your Android project.
 Refer to [osmdroid](https://github.com/osmdroid/osmdroid) documentation.
 
-OSMBonusPack jars from v5.1 are based on osmdroid v4.3
+OSMBonusPack jars from v5.5 are based on osmdroid v5.0.1
 
-(OSMBonusPack jars from v4.5 to v5.0 are based on osmdroid v4.2;
+(OSMBonusPack jars from v5.1 to v5.4 are based on osmdroid v4.3;
+OSMBonusPack jars from v4.5 to v5.0 are based on osmdroid v4.2;
 OSMBonusPack jars from v4.2.6 to v4.4 are based on osmdroid v4.1)
 
 Take care to:
