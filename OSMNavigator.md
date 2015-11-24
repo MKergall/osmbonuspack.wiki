@@ -43,18 +43,18 @@ To add a "via-point" (an intermediate point on the route), long-press on the map
 
 To remove a point (the departure, the destination, or any via-point), tap on its marker, then in the bubble, tap on the "Delete" icon on the right.
 
-In the option menu, use "Itinerary" item to display the route directions as a list. Tap on a direction to open it on the map.
+In the option menu, use "Itinerary" item to display the route directions as a list. Tap on a direction to show it on the map. 
 
 ## Searching for Features
 In the top panel, use the "Features" text field to search for various map features (fuel, cinema, supermarket, shoe shop, etc, etc...). If you just enter some letters, suggestions will be proposed.
 
-If there is no route defined, features will be searched in the "view", the area of the map currently displayed. If you move the view (by panning/zooming), there is no automatic refresh: tap "Search" again everytime you want to search.
+Features are searched in the "view", the area of the map currently displayed. If you move the view (by panning/zooming), there is no automatic refresh: tap "Search" again everytime you want to search. 
 
 Warning: the search returns a maximum of 100 results. Narrow your view if needed.
 
 [[images/osmbonuspackdemo_4_2.png]]
 
-In the options menu, you can use "Features list" item to display all the features as a list.
+In the options menu, you can use "Features list" item to display all the features as a list. Tap on a feature to show it on the map. 
 
 
 ## Searching for Wikipedia entries
@@ -75,7 +75,7 @@ In the form, set:
 
 Then Start Sharing. 
 
-While you are sharing, the "Friends" button appears in the bottom right of the screen. Press this button to list all current members of the group. 
+While you are sharing, the "Friends" button appears in the bottom right of the screen. Press this button to list all current members of the group. Tap on an item to show it on the map. 
 
 Sharing is active until you select "Stop Sharing" item in the options menu. 
 
@@ -106,7 +106,7 @@ With "Pick Overlays", all overlays currently displayed are copied as KML feature
     * copy/cut an item: long-press on it to open the menu
     * paste item from clipboard: using the option menu
     * add a new folder: using the option menu
-    * center the map on the selected item
+    * show the selected item on the map
 
 "Edit Shared Styles" lists all Shared Styles of the current KML document. You can add a new style (option menu), delete a style (long-press), and edit a style (tap). When editing a style, you can:
   * change its "style id"
