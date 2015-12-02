@@ -13,6 +13,7 @@ It will take you 2 minutes, and will provide you 2 advantages:
 https://code.google.com/p/osmbonuspack/wiki/ApplicationsUsingOSMBonusPack
 
 Applications available on Google Play:
+* [OSMNavigator](https://play.google.com/store/apps/details?id=com.osmnavigator)
 * [Guia Alhambra Granavisión](https://play.google.com/store/apps/details?id=com.granavision.android)
 * [Деловой Киров](https://play.google.com/store/apps/details?id=ru.normakirov.dknorma)
 * [GiveMeALift](https://play.google.com/store/apps/details?id=net.givemealift)
