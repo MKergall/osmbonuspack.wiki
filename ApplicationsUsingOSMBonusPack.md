@@ -17,3 +17,4 @@ Applications available on Google Play:
 * [Guia Alhambra Granavisión](https://play.google.com/store/apps/details?id=com.granavision.android)
 * [Деловой Киров](https://play.google.com/store/apps/details?id=ru.normakirov.dknorma)
 * [GiveMeALift](https://play.google.com/store/apps/details?id=net.givemealift)
+* [AIMSICD](https://github.com/SecUpwN/Android-IMSI-Catcher-Detector)
