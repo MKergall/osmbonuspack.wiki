@@ -34,17 +34,18 @@ Then set the following dependencies:
 ## 1.2 Including using JitPack
 
 In the build.gradle of your Project (top level), add the jitpack repository: 
-   repositories { 
-        ...
-        maven { url "https://jitpack.io" }
-   }
+
+    repositories { 
+         ...
+         maven { url "https://jitpack.io" }
+    }
 
 Then in the build.gradle of your app, add this dependency:
 
-dependencies {
-    ...
-    compile 'com.github.MKergall.osmbonuspack:OSMBonusPack:2e8bca2' //release to come very soon...
-}
+    dependencies {
+        ...
+        compile 'com.github.MKergall.osmbonuspack:OSMBonusPack:2e8bca2' //release to come very soon...
+    }
 
 and that's it. 
 
