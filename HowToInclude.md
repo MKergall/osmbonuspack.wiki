@@ -5,6 +5,8 @@ You should be familiar with Android SDK.
 From v5.2, the OSMBonusPack library is now available as an AAR. 
 It is not available on Maven Central. 
 
+## 1.1 Including as a local lib
+
 - In Releases, download the latest osmbonuspack.aar file (osmbonuspack_v5.5.aar)
 - create a "libs" directory at the root of your project, and copy the file inside. 
 - No need to copy default resources for bubbles, as they are already included in the AAR. 
@@ -28,6 +30,23 @@ Then set the following dependencies:
         compile 'org.apache.commons:commons-lang3:3.3.2'
         compile 'com.google.code.gson:gson:2.3'
     }
+
+## 1.2 Including using JitPack
+
+In the build.gradle of your Project (top level), add the jitpack repository: 
+   repositories { 
+        ...
+        maven { url "https://jitpack.io" }
+   }
+
+Then in the build.gradle of your app, add this dependency:
+
+dependencies {
+    ...
+    compile 'com.github.MKergall.osmbonuspack:OSMBonusPack:2e8bca2' //release to come very soon...
+}
+
+and that's it. 
 
 # 2. Using Eclipse (deprecated)
 
