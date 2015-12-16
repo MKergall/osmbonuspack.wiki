@@ -13,6 +13,9 @@ In the option menu "Tile Provider" item, you can choose the tile source between:
   * MapBox Satellite (a wonderful satellite map),
   * MapsForge offline map: see "Working off-line" below.
 
+![MapBox Satellite maps in OSMNavigator](https://github.com/MKergall/osmbonuspack/wiki/images/osmbonuspackdemo_10_1.png)
+MapBox Satellite map
+
 ## GPS location
 When the GPS is on, a green arrow shows the current location.
 When moving, this arrow shows the direction of the move.
