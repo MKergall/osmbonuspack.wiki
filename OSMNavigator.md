@@ -66,6 +66,7 @@ In the Features text field, you can type "wikipedia". This will search for geolo
 
 ## Searching for Pictures
 In the Features text field, you can type "picasa" or "flickr". This will search for geolocalized pictures from these services.
+(Note : the picasa service providing geolocalized pictures is currently broken)
 
 ## Sharing your position with your friends
 ! New feature ! 
@@ -81,6 +82,8 @@ Then Start Sharing.
 While you are sharing, the "Friends" button appears in the bottom right of the screen. Press this button to list all current members of the group. Tap on an item to show it on the map. 
 
 Sharing is active until you select "Stop Sharing" item in the options menu. 
+
+If you exit the application without stopping sharing, your latest position remains visible to your friends, but shown as "offline". 
 
 ## KML Toolbox
 In the options menu, the "KML Toolbox" item is the entry point for handling KML layer.
