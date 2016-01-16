@@ -20,3 +20,4 @@ Applications available on Google Play:
 
 Applications not available on Google Play:
 * [Android IMSI-Catcher Detector](https://secupwn.github.io/Android-IMSI-Catcher-Detector/)
+* [OpenScienceMap](http://www.opensciencemap.org/)
