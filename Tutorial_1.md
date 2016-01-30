@@ -86,7 +86,7 @@ nodeMarker.setSnippet(node.mInstructions);
 
 Set the bubble sub-description with the length and duration of the step:
 ```java
-nodeMarker.setSubDescription(Road.getLengthDurationText(node.mLength, node.mDuration));
+nodeMarker.setSubDescription(Road.getLengthDurationText(this, node.mLength, node.mDuration));
 ```
 
 And put an icon showing the maneuver at this step:
