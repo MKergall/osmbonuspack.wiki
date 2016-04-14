@@ -7,7 +7,9 @@ Normally, for network calls, this is not recommended at all: we should use threa
 Even worst, since Honeycomb SDK (3.0), it is not allowed to make a network call in the main thread (thanks to the "StrictMode.ThreadPolicy" default settings, a NetworkOnMainThreadException exception will be raised).
 
 So:
+
 1. For these tutorials, target an SDK earlier than 3.0
+
 2. Once you have played with the tutos and want to work on your real app, have a look at the OSMNavigator source code, where network calls are done in async tasks.
 
 # Introduction
