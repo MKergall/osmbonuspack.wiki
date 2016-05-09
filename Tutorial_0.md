@@ -53,7 +53,7 @@ And its "main.xml" layout, with the map:
 ```
 
 # 0. Using the Marker overlay
-As we will make a large usage of OSMBonusPack Marker in those tutorials, let's start with a quick presentation.
+As we will make a large usage of Marker in those tutorials, let's start with a quick presentation.
 
 We create a Marker, we screw it at the start point, we set its "anchor" at bottom-center, and we add this Marker to the map's overlays:
 ```
@@ -63,10 +63,11 @@ startMarker.setAnchor(Marker.ANCHOR_CENTER, Marker.ANCHOR_BOTTOM);
 map.getOverlays().add(startMarker);
 ```
 
-You will certainly notice that 2 Marker classes are available: one in osmdroid, and one in OSMBonusPack. Of course, you need to import the OSMBonusPack one:
+(From OSMBonusPack 5.8.1 and osmdroid 5.2, Marker class is now included in osmdroid:
 ```java
-import org.osmdroid.bonuspack.overlays.Marker;
+import org.osmdroid.views.overlay.Marker;
 ```
+)
 
 And we refresh the map. Yes, we will not repeat it everytime, but in order to see your changes, you need to refresh the map - this way:
 ```java
