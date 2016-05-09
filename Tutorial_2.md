@@ -190,7 +190,7 @@ mSelectedPoi.fetchThumbnailOnThread(imageView);
 Much better, isn't it?
 
 # 9. Creating your own bubble layout
-A default layout (grey background) is incuded in the OSMBonusPack AAR: bonuspack\_bubble.xml
+A default layout (grey background) is incuded in the osmdroid AAR: bonuspack\_bubble.xml
 
 An alternative layout (black background) is available in OSMNavigator/res/layout directory: bonuspack\_bubble\_black.xml
 
