@@ -32,7 +32,7 @@ Also provided, very useful route-related utilities:
 
 # Markers with cartoon-bubble
 
-_Note: from OSMBonusPack 5.8 and osmdroid 5.2, Markers are now part of osmdroid. _
+Note: from OSMBonusPack 5.8 and osmdroid 5.2, Markers are now part of osmdroid. 
 
 The [Marker](Tutorial_0) overlay mimics as much as possible its Google Maps V2 equivalent.
 
@@ -42,13 +42,13 @@ This Marker also supports drag events, transparency, rotation, and so on.
 
 # Polygon, Polyline, GroundOverlay, FolderOverlay
 
-_Note: from OSMBonusPack 5.8 and osmdroid 5.2, Polygon, Polyline and FolderOverlay are now part of osmdroid. _
+Note: from OSMBonusPack 5.8 and osmdroid 5.2, Polygon, Polyline and FolderOverlay are now part of osmdroid. 
 
 The [Polygon](Tutorial_5) and Polyline overlays mimic as much as possible their Google Maps V2 equivalents. Both of them also support touch detection and cartoon-bubbles (something not available in Google Maps V2).
 
 The [GroundOverlay](Tutorial_5) also mimic its Google Maps V2 equivalents.
 
-The FolderOverlay has no Google Maps counterpart. It is a container for other overlays. It can contain any Overlay object - including other FolderOverlays?. It is perfect for managing easily logical groups of overlays - for instance a list of Markers - without adding dedicated lists or HashMaps? in your code, as usually needed when using Google Maps V2 API.
+The FolderOverlay has no Google Maps counterpart. It is a container for other overlays. It can contain any Overlay object - including other FolderOverlays. It is perfect for managing easily logical groups of overlays - for instance a list of Markers - without adding dedicated lists or HashMaps in your code, as usually needed when using Google Maps V2 API.
 
 # Marker Clustering
 Marker Clustering is the now classical solution to the "Too Many Markers Problem".
@@ -86,7 +86,7 @@ WARNING: The relevance of Nominatim service is far behind Google Geocoding servi
 
 # Map events handling
 
-_Note: from OSMBonusPack 5.8 and osmdroid 5.2, MapEventsOverlay and MapEventsReceiver are now part of osmdroid. _
+Note: from OSMBonusPack 5.8 and osmdroid 5.2, MapEventsOverlay and MapEventsReceiver are now part of osmdroid. 
 
 [MapEventsOverlay and MapEventsReceiver](Tutorial_5) classes provide a simple way to handle single-press and long-press events somewhere on the map.
 
