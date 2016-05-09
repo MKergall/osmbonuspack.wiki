@@ -31,6 +31,9 @@ Also provided, very useful route-related utilities:
 * DouglasPeuckerReducer, a polyline reducer based on Douglas-Peucker algorithm.
 
 # Markers with cartoon-bubble
+
+_Note: from OSMBonusPack 5.8 and osmdroid 5.2, Markers are now part of osmdroid. _
+
 The [Marker](Tutorial_0) overlay mimics as much as possible its Google Maps V2 equivalent.
 
 It supports the now classical "cartoon-bubble" or InfoWindow. Two standard bubble layouts are provided, each one with its NinePatch background. You can use your own, and contributors are strongly encouraged to share some nice alternatives...
@@ -38,6 +41,9 @@ It supports the now classical "cartoon-bubble" or InfoWindow. Two standard bubbl
 This Marker also supports drag events, transparency, rotation, and so on.
 
 # Polygon, Polyline, GroundOverlay, FolderOverlay
+
+_Note: from OSMBonusPack 5.8 and osmdroid 5.2, Polygon, Polyline and FolderOverlay are now part of osmdroid. _
+
 The [Polygon](Tutorial_5) and Polyline overlays mimic as much as possible their Google Maps V2 equivalents. Both of them also support touch detection and cartoon-bubbles (something not available in Google Maps V2).
 
 The [GroundOverlay](Tutorial_5) also mimic its Google Maps V2 equivalents.
@@ -79,6 +85,9 @@ Migrating from Android Geocoder is a simple change of class name.
 WARNING: The relevance of Nominatim service is far behind Google Geocoding service. Results are sometimes quite surprising, and there is few support for misspelling (e.g. searching for a "Mozar street", you will not find any "Mozart street"). Take this aspect into account before providing a real-life service.
 
 # Map events handling
+
+_Note: from OSMBonusPack 5.8 and osmdroid 5.2, MapEventsOverlay and MapEventsReceiver are now part of osmdroid. _
+
 [MapEventsOverlay and MapEventsReceiver](Tutorial_5) classes provide a simple way to handle single-press and long-press events somewhere on the map.
 
 Example: long-press on the map to define the destination, a new POI,...
