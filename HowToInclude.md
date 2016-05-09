@@ -19,14 +19,14 @@ Then in the build.gradle of your app, add this dependency:
 
     dependencies {
         ...
-        compile 'com.github.MKergall.osmbonuspack:OSMBonusPack:v5.7'
+        compile 'com.github.MKergall:osmbonuspack:v5.8.1'
     }
 
 and that's it. 
 
 ## 1.2 Including as a local lib
 
-- In Releases, download the latest osmbonuspack.aar file (osmbonuspack_v5.7.aar)
+- In Releases, download the latest osmbonuspack.aar file (osmbonuspack_v5.8.1.aar)
 - create a "libs" directory at the root of your project, and copy the file inside. 
 - No need to copy default resources for bubbles, as they are already included in the AAR. 
 - No need to copy other libraries. 
@@ -43,11 +43,11 @@ In your build.gradle, add the following lines:
 Then set the following dependencies: 
 
     dependencies {
-        compile(name:'osmbonuspack_v5.7', ext:'aar')
-        compile 'org.osmdroid:osmdroid-android:5.1@aar'
-        compile "com.android.support:support-v4:22.2.0"
+        compile(name:'osmbonuspack_v5.8.1', ext:'aar')
+        compile 'org.osmdroid:osmdroid-android:5.2@aar'
+        compile "com.android.support:support-v4:23.1.1"
         compile 'org.apache.commons:commons-lang3:3.3.2'
-        compile 'com.google.code.gson:gson:2.3'
+        compile 'com.google.code.gson:gson:2.4'
         compile 'com.squareup.okhttp:okhttp:2.6.0'
     }
 
