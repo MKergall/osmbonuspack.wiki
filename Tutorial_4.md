@@ -16,6 +16,7 @@ Let see it in action. I have a Url to a KML file, and I want to show it on my OS
   * Chicago Transit map (a sample from Google Maps JavaScript API v3 doc): http://gmaps-samples.googlecode.com/svn/trunk/ggeoxml/cta.kml
   * a message in the desert: http://mapsengine.google.com/map/kml?forcekml=1&mid=z6IJfj90QEd4.kcfEKhi8r5LQ
   * Or a guided visit of the "Puy du Fou Grand Parc" - a famous Theme Park in France: http://mapsengine.google.com/map/kml?forcekml=1&mid=z6IJfj90QEd4.kABxpiwxshvA
+
 End of parenthesis)
 
 First of all, you need a KmlDocument:
@@ -107,7 +108,6 @@ Everytime a Placemark has no style defined, the default style will be used to bu
 
 
 ## 13.2 Advanced styling with the Styler
-**Available from OSMBonusPack v4.3**
 
 If you need more advanced mechanisms, then you can specify a "Styler".
 This is an interface providing methods to be applied to each kind of KML Feature or Geometry during the Overlays building.
@@ -197,8 +197,6 @@ The default path for KML files is in the external storage, in a "kml" directory.
 Now, you have a "my_route.kml" file, containing the whole KML content loaded from a url in chapter 12, plus the route shape and route nodes of chapter 1.
 
 # 15. Loading and saving of GeoJSON content
-
-**Available from OSMBonusPack v4.2.9**
 
 [GeoJSON](http://en.wikipedia.org/wiki/GeoJSON) is more or less the JSON equivalent to KML.
 Very easy to use in a HTML/JavaScript context, it rapidly reached a large audience.
