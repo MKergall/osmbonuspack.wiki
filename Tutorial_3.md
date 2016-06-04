@@ -42,7 +42,7 @@ To customize the design of clusters, the first level is to use the available get
 Example:
 ```java
 poiMarkers.getTextPaint().setColor(Color.DKGRAY);
-poiMarkers.getTextPaint().setTextSize(12.0f);
+poiMarkers.getTextPaint().setTextSize(12 * getResources().getDisplayMetrics().density); //taking into account the screen density
 poiMarkers.mAnchorU = Marker.ANCHOR_RIGHT;
 poiMarkers.mAnchorV = Marker.ANCHOR_BOTTOM;
 poiMarkers.mTextAnchorV = 0.40f;
