@@ -30,8 +30,8 @@ Yes, OSRM and GraphHopper are really fast!
 # OSRM
 Issues:
   * Some start/end points "in the green" will lead to no-route answer
-  * The set of available directions is a little bit short. No "Enter/merge", or "Take exit lane on the left/on the right" for instance.
-  * In the demo service, no bicycle or pedestrian routing.
+  * The instructions coding is a little bit complicated. 
+  * In the demo service, no bicycle or pedestrian routing. 
 
 Pros: support for alternate routes. 
 
