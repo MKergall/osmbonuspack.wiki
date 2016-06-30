@@ -44,7 +44,7 @@ The other one is the handler of long press events:
 }
 ```
 
-**Other events are not covered, as they already have a role in default osmdroid usage. If you have a specific need, you can ask by raising an issue.**
+(Other events are not covered, as they already have a role in default osmdroid usage. If you have a specific need, ask by raising an issue in the osmdroid project)
 
 As for other Android event handlers, if you want to "consume" the event, you return true, and if you don't, you return false.
 
