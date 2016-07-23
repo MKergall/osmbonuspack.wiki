@@ -4,11 +4,13 @@ Note: sources of these tutorials can be found in the [OSMBonusPackTuto](https://
 For clarity and simplicity, in these tutorials, we do all API calls in the main thread.
 
 Normally, for network calls, this is not recommended at all: we should use threads and asynchronous tasks.
-Even worst, since Honeycomb SDK (3.0), it is not allowed to make a network call in the main thread (thanks to the "StrictMode.ThreadPolicy" default settings, a NetworkOnMainThreadException exception will be raised).
+Even worst, since Honeycomb SDK (3.0), it is not allowed to make a network call in the main thread: thanks to the "StrictMode.ThreadPolicy" default settings, a NetworkOnMainThreadException exception will be raised.
 
 So:
 
-1. For these tutorials, target an SDK earlier than 3.0
+1. For these tutorials, either target an SDK earlier than 3.0, or disable the StrictMode policy in onCreate, this way:
+`StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();`
+`StrictMode.setThreadPolicy(policy);`
 
 2. Once you have played with the tutos and want to work on your real app, have a look at the OSMNavigator source code, where network calls are done in async tasks.
 
