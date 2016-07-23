@@ -10,8 +10,10 @@ So:
 
 1. For these tutorials, either target an SDK earlier than 3.0, or disable the StrictMode policy in onCreate, this way:
 
-`StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();`
-`StrictMode.setThreadPolicy(policy);`
+```java
+StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();
+StrictMode.setThreadPolicy(policy);
+```
 
 2. Once you have played with the tutos and want to work on your real app, have a look at the OSMNavigator source code, where network calls are done in async tasks.
 
