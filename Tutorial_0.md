@@ -9,6 +9,7 @@ Even worst, since Honeycomb SDK (3.0), it is not allowed to make a network call 
 So:
 
 1. For these tutorials, either target an SDK earlier than 3.0, or disable the StrictMode policy in onCreate, this way:
+
 `StrictMode.ThreadPolicy policy = new StrictMode.ThreadPolicy.Builder().permitAll().build();`
 `StrictMode.setThreadPolicy(policy);`
 
