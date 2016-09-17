@@ -31,6 +31,7 @@ Supported KML object types are listed in the table below, with their related OSM
 | LineString | KmlLineString |
 | Polygon | KmlPolygon |
 | MultiGeometry | KmlMultiGeometry |
+| gx:Track | KmlTrack |
 | Style | Style |
 | ColorStyle | ColorStyle |
 | PolyStyle| ColorStyle |
@@ -65,11 +66,12 @@ Supported Link elements:
 For all supported **Geometry**:
   * extrude, altitudeMode and tesselate (everything related to 3D display) are not supported. Altitude is kept as is.
 
-## Polygon
-  * innerBoundaryIs (holes) are supported from v4.2.6.
+## gx:Track
+Supported attributes are: 
+  * when
+  * gx:coord
 
 ## GroundOverlay
-Supported from v4.2.7.
 
   * Icon href: either a full HTTP address, or a relative path to a local file
   * LatLonBox is supported. Meridian overlapping is not supported.
