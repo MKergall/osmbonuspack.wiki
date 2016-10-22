@@ -100,6 +100,8 @@ Refer to the [[KML]] wiki page and [[GeoJSON]] wiki page for more details.
 You can also look at [[OverpassAPIProvider]], a powerful tool to get OSM data as KML content.
 
 # Integrated tools for off-line maps and Cache Management
+Note: from OSMBonusPack 5.8 and osmdroid 5.2, CacheManager is now part of osmdroid. 
+
 CacheManager allows to download tiles on areas, for later off-line usage. This feature can be completely integrated in Android applications (as shown in OSMNavigator). For end-users, this means:
 
 * no need to find, install and learn external tools
