@@ -2,11 +2,10 @@
 You should be familiar with Android SDK.
 
 # 1. Using Android Studio
-From v5.2, the OSMBonusPack library is now available as an AAR. 
-It is not available on Maven Central. 
+OSMBonusPack library is now available as an AAR. 
 
 ## 1.1 Including using JitPack
-From v5.6, OSMBonusPack is available through JitPack. 
+OSMBonusPack is available through JitPack (it is not available on Maven Central). 
 
 In the build.gradle of your Project (top level), add the jitpack repository: 
 
@@ -19,14 +18,14 @@ Then in the build.gradle of your app, add this dependency:
 
     dependencies {
         ...
-        compile 'com.github.MKergall:osmbonuspack:5.9'
+        compile 'com.github.MKergall:osmbonuspack:6.0'
     }
 
 and that's it. 
 
 ## 1.2 Including as a local lib
 
-- In Releases, download the latest osmbonuspack.aar file (osmbonuspack_v5.9.aar)
+- In Releases, download the latest osmbonuspack.aar file. 
 - create a "libs" directory at the root of your project, and copy the file inside. 
 - No need to copy default resources for bubbles, as they are already included in the AAR. 
 - No need to copy other libraries. 
@@ -43,12 +42,12 @@ In your build.gradle, add the following lines:
 Then set the following dependencies: 
 
     dependencies {
-        compile(name:'osmbonuspack_v5.9', ext:'aar')
-        compile 'org.osmdroid:osmdroid-android:5.4.1:release@aar'
+        compile(name:'osmbonuspack_v6.0', ext:'aar')
         compile "com.android.support:support-v4:23.1.1"
+        compile 'org.osmdroid:osmdroid-android:5.5:release@aar'
         compile 'org.apache.commons:commons-lang3:3.3.2'
-        compile 'com.google.code.gson:gson:2.4'
-        compile 'com.squareup.okhttp:okhttp:2.6.0'
+        compile 'com.google.code.gson:gson:2.7'
+        compile 'com.squareup.okhttp3:okhttp:3.4.1'
     }
 
 # 2. Using Eclipse (deprecated)
