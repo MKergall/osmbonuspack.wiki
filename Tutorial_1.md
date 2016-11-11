@@ -21,7 +21,7 @@ Road road = roadManager.getRoad(waypoints);
 
 then, build a Polyline with the route shape:
 ```java
-Polyline roadOverlay = RoadManager.buildRoadOverlay(road, this);
+Polyline roadOverlay = RoadManager.buildRoadOverlay(road);
 ```
 
 Add this Polyline to the overlays of your map:
