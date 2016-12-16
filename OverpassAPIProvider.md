@@ -48,8 +48,8 @@ OverpassAPIProvider overpassProvider = new OverpassAPIProvider();
 String url = overpassProvider.urlForTagSearchKml("highway=speed_camera", mapView.getBoundingBox(), 500, 30);
 KmlDocument kmlDocument = new KmlDocument();
 boolean ok = overpassProvider.addInKmlFolder(mKmlDocument.mKmlRoot, url);
-FolderOverlay kmlOverlay = (FolderOverlay) kmlDocument.mKmlRoot.buildOverlay(mapView, null, null, kmlDocument);`
-	`map.getOverlays().add(kmlOverlay);
+FolderOverlay kmlOverlay = (FolderOverlay) kmlDocument.mKmlRoot.buildOverlay(mapView, null, null, kmlDocument);
+map.getOverlays().add(kmlOverlay);
 mapView.getOverlays().add(kmlOverlay);
 ```
 
