@@ -43,6 +43,7 @@ Some use cases:
   * Get all features having "website" tag => urlForTagSearchKml("website", bb, limit, timeout);
 
 Code sample (I let you guess what we are retrieving here): 
+
 `OverpassAPIProvider overpassProvider = new OverpassAPIProvider();`
 `String url = overpassProvider.urlForTagSearchKml("highway=speed_camera", mapView.getBoundingBox(), 500, 30);`
 `KmlDocument kmlDocument = new KmlDocument();`
