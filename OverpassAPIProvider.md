@@ -21,9 +21,10 @@ Example when querying "amenity=cinema":
 # KML flavor
 It combines the power of OverpassAPI query language, with the power of KML  representation.
 
-OverpassAPIProvider#urlForTagSearchKml(String tag, BoundingBoxE6 bb, int limit, int timeout) is a helper method to build a request for a simple tag search.
+OverpassAPIProvider#urlForTagSearchKml(String tag, BoundingBoxE6 bb, int limit, int timeout) is a helper method to build a request for a simple tag search. 
 
-OverpassAPIProvider#addInKmlFolder(KmlFolder kmlFolder, String url) performs the query, and convert the result to KML content, that is added in the kmlFolder.
+OverpassAPIProvider#addInKmlFolder(KmlFolder kmlFolder, String url) performs the query, and convert the result to KML content, that is added in the kmlFolder: 
+
 Each OSM element becomes a KML Placemark, with a KML Geometry depending on the OSM type of the element:
   * OSM node becomes a KML Point
   * OSM open way becomes a KML LineString
@@ -40,6 +41,16 @@ Some use cases:
   * Get all shops => urlForTagSearchKml("shop", bb, limit, timeout);
   * Get buildings with their shape => urlForTagSearchKml("building", bb, limit, timeout);
   * Get all features having "website" tag => urlForTagSearchKml("website", bb, limit, timeout);
+
+Code sample (I let you guess what we are retrieving here): 
+`OverpassAPIProvider overpassProvider = new OverpassAPIProvider();`
+`String url = overpassProvider.urlForTagSearchKml("highway=speed_camera", mapView.getBoundingBox(), 500, 30);`
+`KmlDocument kmlDocument = new KmlDocument();`
+`boolean ok = overpassProvider.addInKmlFolder(mKmlDocument.mKmlRoot, url);`
+`FolderOverlay kmlOverlay = (FolderOverlay) kmlDocument.mKmlRoot.buildOverlay(mapView, null, null, kmlDocument);`
+	`map.getOverlays().add(kmlOverlay);`
+`mapView.getOverlays().add(kmlOverlay);`
+
 
 Example when querying "building":
 
