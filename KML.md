@@ -95,7 +95,7 @@ Inline styles are supported at loading, and converted to shared styles.
 None of "gx:" elements are supported.
 
 ## StyleMap
-Supported from v4.6
+Supported (but note that the highlighted style will not be used to actually highlight overlays). 
 
 ## ExtendedData
   * **Data** are supported, with their name and value. displayName is not handled.
