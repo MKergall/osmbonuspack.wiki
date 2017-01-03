@@ -18,7 +18,7 @@ Then in the build.gradle of your app, add this dependency:
 
     dependencies {
         ...
-        compile 'com.github.MKergall:osmbonuspack:6.0'
+        compile 'com.github.MKergall:osmbonuspack:6.1'
     }
 
 and that's it. 
@@ -42,9 +42,9 @@ In your build.gradle, add the following lines:
 Then set the following dependencies: 
 
     dependencies {
-        compile(name:'osmbonuspack_v6.0', ext:'aar')
+        compile(name:'osmbonuspack_v6.1', ext:'aar')
         compile "com.android.support:support-v4:23.1.1"
-        compile 'org.osmdroid:osmdroid-android:5.5:release@aar'
+        compile 'org.osmdroid:osmdroid-android:5.6.2'
         compile 'org.apache.commons:commons-lang3:3.3.2'
         compile 'com.google.code.gson:gson:2.7'
         compile 'com.squareup.okhttp3:okhttp:3.4.1'
