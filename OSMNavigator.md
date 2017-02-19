@@ -102,9 +102,8 @@ The query should be an [OSM tag](http://wiki.openstreetmap.org/wiki/Tags), in th
 
 Some examples: "shop=bakery", "amenity=cinema", or "building".
 
-
-### Record Tracks
-When you activate "Record Tracks", you start recording of your own track, and of the track of all your friends (see the Sharing feature above). Each track is displayed on the map, and recorded in a KML Track. 
+### "Record Tracks"
+When you activate "Record Tracks" item, you start recording of your own track, and of the track of all your friends (see the Sharing feature above). Each track is displayed on the map, and recorded in a KML Track. 
 
 ### "Pick Overlays"
 With "Pick Overlays", all overlays currently displayed are copied as KML features.
