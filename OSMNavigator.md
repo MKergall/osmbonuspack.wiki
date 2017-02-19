@@ -88,21 +88,29 @@ If you exit the application without stopping sharing, your latest position remai
 ## KML Toolbox
 In the options menu, the "KML Toolbox" item is the entry point for handling KML layer.
 
-"Open url..." opens a KML file from its url (KMZ and GeoJSON content are not supported).
+### "Open url..." 
+opens a KML file from its url (KMZ and GeoJSON content are not supported).
 
-"Open file..." opens a file. The type is defined from the file name extension: .kml for KML, .kmz for KMZ, .json for GeoJSON.
+### "Open file..." 
+opens a file. The type is defined from the file name extension: .kml for KML, .kmz for KMZ, .json for GeoJSON.
 
 Files are loaded from the SD card directory, from the "kml" sub-directory. Using the Android file manager, it is also possible to open a file located anywhere on the device, as long as its extension is .kml, .kmz or .json.
 
+### "OverpassAPI Wizard"
 With "OverpassAPI Wizard", you can directly query OpenStreetMap underlying data using OverpassAPI service, and get the resulting OSM features (nodes, ways and relations) displayed as KML features.
 The query should be an [OSM tag](http://wiki.openstreetmap.org/wiki/Tags), in the form "key=value", or just "key".
 
 Some examples: "shop=bakery", "amenity=cinema", or "building".
 
 
+### Record Tracks
+When you activate "Record Tracks", you start recording of your own track, and of the track of all your friends (see the Sharing feature above). Each track is displayed on the map, and recorded in a KML Track. 
+
+### "Pick Overlays"
 With "Pick Overlays", all overlays currently displayed are copied as KML features.
 
-"Edit Features..." opens a simple KML editor, where you can:
+### "Edit Features..." 
+opens a simple KML editor, where you can:
   * Edit the name and description of a Feature
   * Set its visibility
   * Set its style, by choosing one of the Shared Styles of the KML document (see below)
@@ -114,7 +122,8 @@ With "Pick Overlays", all overlays currently displayed are copied as KML feature
     * add a new folder: using the option menu
     * show the selected item on the map
 
-"Edit Shared Styles" lists all Shared Styles of the current KML document. You can add a new style (option menu), delete a style (long-press), and edit a style (tap). When editing a style, you can:
+### "Edit Shared Styles" 
+lists all Shared Styles of the current KML document. You can add a new style (option menu), delete a style (long-press), and edit a style (tap). When editing a style, you can:
   * change its "style id"
   * define its icon. 2 methods:
     * It can be the full url.
@@ -122,12 +131,15 @@ With "Pick Overlays", all overlays currently displayed are copied as KML feature
   * define the fill & outline colors
   * define the outline width
 
-"Save as..." saves the current KML layer, either as a KML or GeoJSON file, depending on the extension (.kml or .json). Files are saved on the SD card directory, in the "kml" sub-directory.
+### "Save as..." 
+saves the current KML layer, either as a KML or GeoJSON file, depending on the extension (.kml or .json). Files are saved on the SD card directory, in the "kml" sub-directory.
 
-"Clear" empties the current KML layer.
+### "Clear" 
+empties the current KML layer.
 
+## Add a KML Point
 With a long-press directly at the desired location on the map, you can add a KML Point.
-Long-press on a KML Point marker to drag it at another location.
+Long-press on a KML Point marker to drag it at another location. 
 
 ## Working off-line
 
