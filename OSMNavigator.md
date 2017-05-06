@@ -2,14 +2,14 @@
 
 OSMNavigator is a generic map application for Android, based on OSMBonusPack library. It is simple and compact.
 
-It can be downloaded on [Google Play](https://play.google.com/store/apps/details?id=com.osmnavigator).
+[![Get it on Google Play](http://steverichey.github.io/google-play-badge-svg/img/en_get.svg)](https://play.google.com/store/apps/details?id=com.osmnavigator)
 
 # Features
 
 ## Display an OpenStreetMap map
 In the option menu "Tile Provider" item, you can choose the tile source between:
   * OSM Standard map,
-  * OSM by MapQuest,
+  * OSM by night (better for a usage in the dark),
   * MapBox Satellite (a wonderful satellite map),
   * MapsForge offline map: see "Working off-line" below.
 
