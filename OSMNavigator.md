@@ -161,6 +161,8 @@ In the "Tile Provider" option item, take care to select MapsForge.
 
 If you have multiple ".map" files in this directory, the first one (in alphabetical order) will be loaded.
 
+You can also put in this directory a [MapsForge "Render Theme"](https://github.com/mapsforge/mapsforge/blob/master/docs/Rendertheme.md). A Render Theme gives a high level of control on the rendering of the map: which features are displayed, and how. 
+The first ".xml" file found in this directory (in alphabetical order) will be loaded as render theme.
 
 ### Using the Cache Manager
 In the options menu, you can use the "Cache Manager" option to download in advance the tiles of an area.
