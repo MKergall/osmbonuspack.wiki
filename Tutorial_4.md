@@ -13,7 +13,7 @@ Let see it in action. I have a Url to a KML file, and I want to show it on my OS
 
 (Parenthesis - If you don't have such Url, pick one of those:
   * Paris Tour: http://mapsengine.google.com/map/kml?forcekml=1&mid=z6IJfj90QEd4.kUUY9FoHFRdE
-  * Chicago Transit map (a sample from Google Maps JavaScript API v3 doc): http://gmaps-samples.googlecode.com/svn/trunk/ggeoxml/cta.kml
+  * Chicago Transit map (a sample from Google Maps JavaScript API v3 doc): http://mapsengine.google.com/map/kml?forcekml=1&mid=12phHnQP7CcPH07FaT9p1YyaNvCE
   * a message in the desert: http://mapsengine.google.com/map/kml?forcekml=1&mid=z6IJfj90QEd4.kcfEKhi8r5LQ
   * Or a guided visit of the "Puy du Fou Grand Parc" - a famous Theme Park in France: http://mapsengine.google.com/map/kml?forcekml=1&mid=z6IJfj90QEd4.kABxpiwxshvA
 
