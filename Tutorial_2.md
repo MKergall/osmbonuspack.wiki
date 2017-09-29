@@ -6,10 +6,10 @@
 Example: I would like to see where are the cinemas (or restaurants, or hotels, or fuel stations, or whatever...) close to my position.
 OpenStreetMap contains a lot of POIs, and Nominatim service allows to search for them.
 
-First of all, we instantiate a Nominatim POI Provider and do the request:
+First of all, we instantiate a Nominatim POI Provider (Nominatim service only requires you to define your user agent), and do the request:
 
 ```java
-NominatimPOIProvider poiProvider = new NominatimPOIProvider();
+NominatimPOIProvider poiProvider = new NominatimPOIProvider("OSMBonusPackTutoUserAgent");
 ArrayList<POI> pois = poiProvider.getPOICloseTo(startPoint, "cinema", 50, 0.1);
 ```
 
