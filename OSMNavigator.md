@@ -142,27 +142,8 @@ Long-press on a KML Point marker to drag it at another location.
 
 ## Working off-line
 
-The options to display a map when offline are described below.
-Note that when offline, you will have no search and no routing.
-
-### Using MOBAC
-You can create maps using [MOBAC](http://mobac.sourceforge.net). Most MOBAC formats mentionning "osmdroid" should be supported. Use Osmdroid ZIP format if you don't care.
-You can refer to this [StackOverflow answer](http://stackoverflow.com/questions/22862534/download-maps-for-osmdroid/22868462#22868462) for more details.
-
-
-Copy the resulting file on your device, in your SD card directory, inside an "osmdroid" sub-directory (if you already used OSMNavigator before, this "osmdroid" sub-directory already exists).
-
-All compatible map files found in this directory will be loaded by OSMNavigator when the application starts.
-
-### Using MapsForge maps
-You can download a MapsForge map on [MapsForge Download server](http://download.mapsforge.org).
-Copy it on your device, in your SD card directory, inside a "mapsforge" sub-directory.
-In the "Tile Provider" option item, take care to select MapsForge.
-
-If you have multiple ".map" files in this directory, the first one (in alphabetical order) will be loaded.
-
-You can also put in this directory a [MapsForge "Render Theme"](https://github.com/mapsforge/mapsforge/blob/master/docs/Rendertheme.md). A Render Theme gives a high level of control on the rendering of the map: which features are displayed, and how. 
-The first ".xml" file found in this directory (in alphabetical order) will be loaded as render theme.
+The options to display a map when offline are described below. 
+Note that when offline, you will have no search and no routing. 
 
 ### Using the Cache Manager
 In the options menu, you can use the "Cache Manager" option to download in advance the tiles of an area.
@@ -170,3 +151,24 @@ In the options menu, you can use the "Cache Manager" option to download in advan
 Note that the "depth" is limited to 5 zoom levels, from the current zoom level.
 
 The Cache Manager downloads the tiles in the standard osmdroid cache. It can be used multiple times, at various positions and zoom levels.
+
+### Using MapsForge maps
+MapsForge maps are vector maps. This means they are quite compact (you can keep an entire region locally in your device), but rendering can be quite slow. 
+
+You can download a MapsForge map (".map" files) on [MapsForge Download server](http://download.mapsforge.org).
+Copy the map file on your device, in your SD card directory, inside a "mapsforge" sub-directory.
+In the "Tile Provider" option item, take care to select MapsForge.
+
+If you have multiple ".map" files in this directory, the first one (in alphabetical order) will be loaded.
+
+You can also put in this directory a [MapsForge "Render Theme"](https://github.com/mapsforge/mapsforge/blob/master/docs/Rendertheme.md). A Render Theme gives a high level of control on the rendering of the map: which features are displayed, and how. 
+The first ".xml" file found in this directory (in alphabetical order) will be loaded as render theme.
+
+### Using MOBAC
+You can create maps using [MOBAC](http://mobac.sourceforge.net). Most MOBAC formats mentionning "osmdroid" should be supported. Use Osmdroid ZIP format if you don't care.
+You can refer to this [StackOverflow answer](http://stackoverflow.com/questions/22862534/download-maps-for-osmdroid/22868462#22868462) for more details.
+
+Copy the resulting file on your device, in your SD card directory, inside an "osmdroid" sub-directory (if you already used OSMNavigator before, this "osmdroid" sub-directory already exists).
+
+All compatible map files found in this directory will be loaded by OSMNavigator when the application starts.
+
