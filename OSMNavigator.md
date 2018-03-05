@@ -159,7 +159,7 @@ You can download a MapsForge v4 map (".map" file) on [MapsForge Download server]
 Copy the map file on your device, in your SD card directory, inside a "mapsforge" sub-directory.
 In the "Tile Provider" option item, take care to select MapsForge.
 
-If you have multiple ".map" files in this directory, the first one (in alphabetical order) will be loaded.
+You can have multiple ".map" files in this directory, all of them will be loaded and used. 
 
 You can also put in this directory a [MapsForge "Render Theme"](https://github.com/mapsforge/mapsforge/blob/master/docs/Rendertheme.md). A Render Theme gives a high level of control on the rendering of the map: which features are displayed, and how. 
 The first ".xml" file found in this directory (in alphabetical order) will be loaded as render theme.
