@@ -155,7 +155,7 @@ The Cache Manager downloads the tiles in the standard osmdroid cache. It can be 
 ### Using MapsForge maps
 MapsForge maps are vector maps. This means they are quite compact (you can keep an entire region locally in your device), but rendering can be quite slow. 
 
-You can download a MapsForge map (".map" files) on [MapsForge Download server](http://download.mapsforge.org).
+You can download a MapsForge v4 map (".map" file) on [MapsForge Download server](http://download.mapsforge.org).
 Copy the map file on your device, in your SD card directory, inside a "mapsforge" sub-directory.
 In the "Tile Provider" option item, take care to select MapsForge.
 
