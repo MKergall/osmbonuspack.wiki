@@ -85,8 +85,8 @@ Sharing is active until you select "Stop Sharing" item in the options menu.
 
 If you exit the application without stopping sharing, your latest position remains visible to your friends, but shown as "offline". 
 
-## KML Toolbox
-In the options menu, the "KML Toolbox" item is the entry point for handling KML layer.
+## MyMap - KML Toolbox
+In the options menu, the "My Map" item is the entry point for handling KML layer.
 
 ### "Open url..." 
 opens a KML file from its url (KMZ and GeoJSON content are not supported).
@@ -103,7 +103,7 @@ The query should be an [OSM tag](http://wiki.openstreetmap.org/wiki/Tags), in th
 Some examples: "shop=bakery", "amenity=cinema", or "building".
 
 ### "Record Tracks"
-When you activate "Record Tracks" item, you start recording of your own track, and of the track of all your friends (see the Sharing feature above). Each track is displayed on the map, and recorded in a KML Track. 
+When you activate "Record Tracks" item, you start recording your own track, and the track of all your friends (see the Sharing feature above). Each track is displayed on the map, and recorded in a KML Track. 
 
 ### "Pick Overlays"
 With "Pick Overlays", all overlays currently displayed are copied as KML features.
@@ -142,17 +142,16 @@ Long-press on a KML Point marker to drag it at another location.
 
 ## Working off-line
 
-The options to display a map when offline are described below. 
-Note that when offline, you will have no search and no routing. 
+3 options are available to display a map when offline. Note that when offline, you will have no search and no routing. 
 
-### Using the Cache Manager
+### 1. Using the Cache Manager
 In the options menu, you can use the "Cache Manager" option to download in advance the tiles of an area.
 
 Note that the "depth" is limited to 5 zoom levels, from the current zoom level.
 
 The Cache Manager downloads the tiles in the standard osmdroid cache. It can be used multiple times, at various positions and zoom levels.
 
-### Using MapsForge maps
+### 2. Using MapsForge maps
 MapsForge maps are vector maps. This means they are quite compact (you can keep an entire region locally in your device), but rendering can be quite slow. 
 
 You can download a MapsForge v4 map (".map" file) on [MapsForge Download server](http://download.mapsforge.org).
@@ -164,7 +163,7 @@ You can have multiple ".map" files in this directory, all of them will be loaded
 You can also put in this directory a [MapsForge "Render Theme"](https://github.com/mapsforge/mapsforge/blob/master/docs/Rendertheme.md). A Render Theme gives a high level of control on the rendering of the map: which features are displayed, and how. 
 The first ".xml" file found in this directory (in alphabetical order) will be loaded as render theme.
 
-### Using MOBAC
+### 3. Using MOBAC files
 You can create maps using [MOBAC](http://mobac.sourceforge.net). Most MOBAC formats mentionning "osmdroid" should be supported. Use Osmdroid ZIP format if you don't care.
 You can refer to this [StackOverflow answer](http://stackoverflow.com/questions/22862534/download-maps-for-osmdroid/22868462#22868462) for more details.
 
