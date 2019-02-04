@@ -19,6 +19,7 @@ The table below shows the mapping in both ways between GeoJSON types and KML cla
 | GeometryCollection | KmlMultiGeometry |
 
 MultiPoint is supported at loading only, and converted to KmlMultiGeometry.
+MultiLineString and MultiPolygon are supported (from 6.5.4) at loading only, and converted to KmlMultiGeometry. 
 
 At loading, other GeoJSON types will be ignored.
 At saving, other KML classes will be ignored.
