@@ -3,7 +3,7 @@
 
 In OSMBonusPack, support for GeoJSON is done through KML objects.
 
-We assume the reader understand both the [GeoJSON concepts](http://geojson.org/geojson-spec.html) and the [KML concepts](https://developers.google.com/kml/documentation/kmlreference).
+We assume the reader understands both the [GeoJSON concepts](http://geojson.org/geojson-spec.html) and the [KML concepts](https://developers.google.com/kml/documentation/kmlreference).
 
 # Mapping between GeoJSON types and KML classes
 
