@@ -37,7 +37,8 @@ map.invalidate();
 # 2. Playing with the RoadManager
 
 Okay, but I wanted this route for bicycles…
-OSRM service supports bicycles, so just set the appropriate option (before getting the road): 
+
+OSRM service also handle routing for bicycles and pedestrians. So just set the appropriate option (before getting the road): 
 ```java
 ((OSRMRoadManager)roadManager).setMean(OSRMRoadManager.MEAN_BY_BIKE);
 ```
