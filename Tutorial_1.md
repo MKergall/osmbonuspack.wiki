@@ -36,22 +36,12 @@ map.invalidate();
 
 # 2. Playing with the RoadManager
 
-- Okay, but I wanted this route for bicycles...
-
-- First, change to MapQuestRoadManager, as it supports bicycle routes. Bad news, MapQuest service now requires an API key, so you will also have to register at http://developer.mapquest.com, and obtain this API key.
-
-Then, in the code, just few changes, not too complicated:
+Okay, but I wanted this route for bicycles…
+OSRM service supports bicycles, so just set the appropriate option (before getting the road): 
 ```java
-RoadManager roadManager = new MapQuestRoadManager("_YOUR MAPQUEST API KEY_");
+((OSRMRoadManager)roadManager).setMean(OSRMRoadManager.MEAN_BY_BIKE);
 ```
-
-Then set appropriate option (before getting the road):
-```java
-roadManager.addRequestOption("routeType=bicycle");
-```
-(all MapQuest options are described here: http://open.mapquestapi.com/guidance/)
-
-Done.
+And try again!
 
 # 3. Showing the Route steps on the map #
 
