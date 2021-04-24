@@ -4,7 +4,7 @@
 
 First, get a road manager:
 ```java
-RoadManager roadManager = new OSRMRoadManager(this);
+RoadManager roadManager = new OSRMRoadManager(this, MY_USER_AGENT);
 ```
 
 Set-up your start and end points:
