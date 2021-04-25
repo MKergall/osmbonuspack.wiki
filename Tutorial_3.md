@@ -13,10 +13,9 @@ RadiusMarkerClusterer poiMarkers = new RadiusMarkerClusterer(this);
 ```
 
 You also have to set an icon for the clusters. This is the icon to be used when there are many markers in a cluster.
-As this icon must be a Bitmap, here is the usual way to get a Bitmap from a Drawable resource:
+Android SDK making it more and more complex, here is a simple and safe way to get a Bitmap from a Drawable resource:
 ```java
-Drawable clusterIconD = getResources().getDrawable(R.drawable.marker_cluster);
-Bitmap clusterIcon = ((BitmapDrawable)clusterIconD).getBitmap();
+Bitmap clusterIcon = BonusPackHelper.getBitmapFromVectorDrawable(this, R.drawable.marker_cluster);
 ```
 
 Then you can set this icon to clusters:
