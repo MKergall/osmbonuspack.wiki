@@ -31,7 +31,10 @@ The result when searching for "bakery" with NominatimPOIProvider:
 
 [[images/tuto_clustering.png]]
 
-If you zoom in, each individual marker appears. When you zoom out, they are grouped and displayed with the cluster icon. Fine, isn't it?
+If you zoom in, each individual marker appears. When you zoom out, they are grouped and displayed with the cluster icon. 
+If you tap on a cluster icon, it automatically zoom in, fitting to the box of all included markers. 
+
+Fine, isn't it?
 
 # 11. Customizing the clusters design - and beyond
 
