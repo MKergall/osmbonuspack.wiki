@@ -70,7 +70,7 @@ You can easily customize its look&feel (cluster icon, cluster size, text style a
 Result is a list of POI objects containing the position of the POI, and POI information.
 
 # Geocoding and Reverse Geocoding
-Android provides the [Geocoder](http://developer.android.com/reference/android/location/Geocoder.html) class. BUT... according to Google Maps APIs Terms of Service, it can only be used in relation with a Google map. (see https://developers.google.com/maps/terms, item (g): No Use of Content without a Google Map)
+Android provides the [Geocoder](http://developer.android.com/reference/android/location/Geocoder.html) class. BUT... according to Google Maps APIs Terms of Service, it can only be used in relation with a Google map. (see https://developers.google.com/maps/terms, item (e): No Use With Non-Google Maps)
 
 If you are using osmdroid, you are probably not displaying a Google map.
 
