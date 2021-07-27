@@ -9,6 +9,7 @@
   * [[Tutorial 4 (KML and GeoJSON support)|Tutorial_4]]
   * [[Tutorial 5 (Overlays)|Tutorial_5]]
 * [[OSMNavigator application|OSMNavigator]]
+* [[NooTous application|NooTous]]
 * Other
   * [[GeoJSON]], [[KML]]
   * [[OverpassAPIProvider]]
