@@ -12,3 +12,7 @@ For each user, the following data are stored:
 
 # Usage
 Every time number matters. Mass protests for instance. 
+
+# Get it
+Currently under review on Google Play. 
+[Download it here](http://comob.free.fr/NooTous-v1.1.apk) in the meantime. 
