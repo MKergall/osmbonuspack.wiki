@@ -15,4 +15,4 @@ Every time number matters. Mass protests for instance.
 
 # Get it
 Currently under review on Google Play. 
-Download it here in the meantime: http://comob.free.fr/NooTous/NooTous-v1.1.apk
+Download it here in the meantime: http://comob.free.fr/NooTous
