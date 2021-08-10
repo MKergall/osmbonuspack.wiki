@@ -11,10 +11,10 @@ For each user, the following data are stored:
 * Date/time of first and last updates
 
 # Usage
-Every time number matters. Mass protests for instance. 
+Every time number matters. Mass protests. Supporters Clubs. Music events. Flash mobs. Etc. 
 
 # Get it
 [![Get it on Google Play](http://steverichey.github.io/google-play-badge-svg/img/en_get.svg)](https://play.google.com/store/apps/details?id=com.nootous)
 
 # More details
-Here: http://comob.org/NooTous
+Here: https://comob.org/NooTous
