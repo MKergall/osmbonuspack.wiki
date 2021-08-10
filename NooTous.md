@@ -14,5 +14,7 @@ For each user, the following data are stored:
 Every time number matters. Mass protests for instance. 
 
 # Get it
-Currently under review on Google Play. 
-Download it here in the meantime: http://comob.free.fr/NooTous
+[![Get it on Google Play](http://steverichey.github.io/google-play-badge-svg/img/en_get.svg)](https://play.google.com/store/apps/details?id=com.nootous)
+
+# More details
+Here: http://comob.org/NooTous
