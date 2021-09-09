@@ -18,6 +18,7 @@ Applications available on Google Play:
 * [Деловой Киров](https://play.google.com/store/apps/details?id=ru.normakirov.dknorma)
 * [GiveMeALift](https://play.google.com/store/apps/details?id=net.givemealift)
 * [Transportr](https://github.com/grote/Transportr)
+* [NooTous](https://github.com/MKergall/osmbonuspack/wiki/NooTous)
 
 Applications not available on Google Play:
 * [Android IMSI-Catcher Detector](https://secupwn.github.io/Android-IMSI-Catcher-Detector/)
