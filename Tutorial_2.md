@@ -154,10 +154,9 @@ btn.setOnClickListener(new View.OnClickListener() {
 });
 ```
 
-# 8. Quick overview of the Flickr and Picasa POIs
-There is a POI provider for retrieving geolocalized Flickr photos, and another one for Picasa photos.
+# 8. Quick overview of the Flickr POIs
+There is a POI provider for retrieving geolocalized Flickr photos.
 The API are very similar to GeoNamesPOIProvider.
-Let's start with Flickr.
 First, you will need to obtain your own API key from Flickr - this is easy.
 
 Then just change the poiProvider calls this way:
