@@ -1,5 +1,7 @@
 # Introduction
-Some statistics: the osmbonuspack library is dowloaded approximately 6 times per day. Not the demo application: the library! We haven't a clue why.
+Some statistics: 
+* The osmbonuspack library is dowloaded approximately 6 times per day. Not the demo application: the library! We haven't a clue why.
+* The largest usage of OSRM routing service is coming from applications using osmbonuspack. 
 
 If you are using or planning to use this pack, please let a comment here, giving the information you want about your application/library/framework/project/whatever.
 
