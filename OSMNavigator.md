@@ -70,21 +70,19 @@ In the Features text field, you can type "picasa" or "flickr". This will search 
 (Note : the picasa service providing geolocalized pictures is currently broken)
 
 ## Sharing your position with your friends
-! New feature ! 
-
 In the options menu, select "Share with Friends" item. 
 In the form, set: 
 - Your nickname. This is the name that your friends will see. 
 - The name of the group you want to belong. You will see the position of all users belonging to this group. And all users belonging to this group will see your position. So choose a group name according to the level of privacy you want. 
-- Optionaly, a message to the group. 
+- Optionally, a message to the group. 
 
 Then Start Sharing. 
 
-While you are sharing, the "Friends" button appears in the bottom right of the screen. Press this button to list all current members of the group. Tap on an item to show it on the map. 
+While you are sharing, the "Friends" button appears in the bottom right of the screen. Press this button to list all current members of the group. Tap on an item to show this friend on the map. 
 
 Sharing is active until you select "Stop Sharing" item in the options menu. 
 
-If you exit the application without stopping sharing, your latest position remains visible to your friends, but shown as "offline". 
+If you exit the application without stopping sharing, your latest position remains visible to your friends, shown as "offline". After 10 days, it will be automatically deleted. 
 
 ## MyMap - KML Toolbox
 In the options menu, the "My Map" item is the entry point for handling KML layer.
