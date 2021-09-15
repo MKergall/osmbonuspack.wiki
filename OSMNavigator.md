@@ -151,6 +151,8 @@ Note that the "depth" is limited to 5 zoom levels, from the current zoom level.
 The Cache Manager downloads the tiles in the standard osmdroid cache. It can be used multiple times, at various positions and zoom levels.
 
 ### 2. Using MapsForge maps
+WARNING - WARNING - WARNING - Due to Google policies restricting drastically file access to apps, this feature is not available anymore on Android 11+ devices. 
+
 MapsForge maps are vector maps. This means they are quite compact (you can keep an entire region locally in your device), but rendering can be quite slow. 
 
 You can download a MapsForge v4 map (".map" file) on [MapsForge Download server](http://download.mapsforge.org).
