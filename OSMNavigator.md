@@ -5,6 +5,8 @@ OSMNavigator is a generic map application for Android, based on OSMBonusPack lib
 <a href="https://play.google.com/store/apps/details?id=com.osmnavigator">
 <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" height="90"></a>
 
+Or download here the latest version: [OSMNavigator-v2.8.apk](https://comob.org/NooTous/OSMNavigator-v2.8.apk)
+
 # Features
 
 ## Display an OpenStreetMap map
