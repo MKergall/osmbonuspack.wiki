@@ -27,10 +27,9 @@ public class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        Configuration.getInstance().setUserAgentValue("MyOwnUserAgent/1.0");
         setContentView(R.layout.main);
         MapView map = (MapView) findViewById(R.id.map);
-        map.setTileSource(TileSourceFactory.MAPNIK);
-        map.setBuiltInZoomControls(true);
         map.setMultiTouchControls(true);
 
         GeoPoint startPoint = new GeoPoint(48.13, -1.63);
