@@ -22,7 +22,8 @@ And that's it. There is no registration, no access to personal data, like emails
 Every time number matters. Mass protests. Supporters Clubs. Music events. Flash mobs. Etc. 
 
 # Get it
-[![Get it on Google Play](http://steverichey.github.io/google-play-badge-svg/img/en_get.svg)](https://play.google.com/store/apps/details?id=com.nootous)
+<a href="https://play.google.com/store/apps/details?id=com.nootous">
+<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" alt="Get it on Google Play" height="90"></a>
 
 # More details
 Here: https://comob.org/NooTous
